@@ -59,6 +59,109 @@
     }
   },
   {
+    "score": 74,
+    "reasons": [
+      "Matched skills: C#, .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: C#",
+      "Preferred location: India",
+      "Experience fit around 2+ years"
+    ],
+    "matched_skills": [
+      "C#",
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "3884567313",
+      "title": ".Net Developer \u2013C#",
+      "company": "LatentBridge",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-%E2%80%93c%23-at-latentbridge-3884567313",
+      "description": ".Net Developer \u2013C# .Net Developer \u2013C# LatentBridge Pune Division, Maharashtra, India 2 years ago",
+      "tags": [
+        ".net",
+        "c#"
+      ],
+      "published_at": "2024-04-04",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "6781d61ef73107d381e30c9535bf76e979013c3f"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target .Net Developer \u2013C# at LatentBridge by foregrounding C#, .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "C#",
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        "C#",
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 68,
+    "reasons": [
+      "Matched skills: SQL, C#, .Net, JavaScript",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: SQL",
+      "Preferred location: India",
+      "Role asks for 9+ years"
+    ],
+    "matched_skills": [
+      "SQL",
+      "C#",
+      ".Net",
+      "JavaScript"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4473621570",
+      "title": "Lead II - Software Engineering (.Net Developer)",
+      "company": "UST",
+      "location": "Trivandrum, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
+      "description": "Role Description Experience: 7 to 9 years . We are looking for a highly motivated and experienced Senior .NET Developer with expertise in ASP.NET using C#. This role is ideal for a seasoned backend engineer who is passionate about expanding their skillset and transitioning into a Full Stack Developer role. You will be instrumental in building robust backend systems while actively learning and contributing to our modern front-end frameworks, specifically React. Strong emphasis on ASP.NET (Web Forms, MVC, or Core) and C#. - Proficiency in database design and development, including SQL Server (or other relational databases like PostgreSQL, MySQL), T-SQL, stored procedures, and query optimization. - Solid understanding of Object-Oriented Programming (OOP) principles, design patterns, and clean architecture. - Experience with RESTful API design and development. - Familiarity with version control systems, particularly Git. - Understanding of software testing principles (unit, integration, end-to-end testing). - A strong eagerness and proven capacity to learn and adapt to new technologies, specifically modern JavaScript frameworks like React. Experience in the financial domain or understanding of investment banking workflows. Excellent problem-solving, analytical, and debugging skills. Skills NET, C#, Microsoft SQL Server, REST, React, Git, Unit Testing",
+      "tags": [
+        "sql",
+        ".net",
+        "c#",
+        "javascript"
+      ],
+      "published_at": "2026-11-16",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target Lead II - Software Engineering (.Net Developer) at UST by foregrounding SQL, C#, .Net, JavaScript and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "SQL",
+        "C#",
+        ".Net",
+        "JavaScript"
+      ],
+      "missing_resume_keywords": [
+        "SQL",
+        "C#",
+        ".Net",
+        "JavaScript"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
     "score": 64,
     "reasons": [
       "Matched skills: SQL, C#, .Net",
@@ -165,32 +268,19 @@
     ],
     "job": {
       "source": "linkedin",
-      "source_id": "4473621570",
-      "title": "Lead II - Software Engineering (.Net Developer)",
-      "company": "UST",
-      "location": "Trivandrum, Kerala, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
-      "description": "Lead II - Software Engineering (.Net Developer) Lead II - Software Engineering (.Net Developer) UST Trivandrum, Kerala, India Actively Hiring 1 week ago",
+      "source_id": "4495502924",
+      "title": ".Net Developer",
+      "company": "BNP Paribas",
+      "location": "Tamil Nadu, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-at-bnp-paribas-4495502924",
+      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India Actively Hiring 4 days ago",
       "tags": [
         ".net"
       ],
-      "published_at": "2026-11-16",
+      "published_at": "2026-11-26",
       "remote": false,
       "metadata": {},
-      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target Lead II - Software Engineering (.Net Developer) at UST by foregrounding .Net and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        ".Net"
-      ],
-      "missing_resume_keywords": [
-        ".Net"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
+      "fingerprint": "36b77a2ded6fbd30fb5147b0899ac94fe1794442"
     }
   },
   {
@@ -212,7 +302,7 @@
       "company": "Wissen Technology",
       "location": "Pune Division, Maharashtra, India",
       "url": "https://in.linkedin.com/jobs/view/sr-net-developer-wissen-at-wissen-technology-4489742291",
-      "description": "Sr .NET Developer - Wissen Sr .NET Developer - Wissen Wissen Technology Pune Division, Maharashtra, India Actively Hiring 1 week ago",
+      "description": "Sr .NET Developer - Wissen Sr .NET Developer - Wissen Wissen Technology Pune Division, Maharashtra, India Actively Hiring 2 weeks ago",
       "tags": [
         ".net"
       ],
@@ -220,48 +310,6 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "62ac355539bdeed9d9b34e7911b40e7554bd8b7c"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target Sr .NET Developer - Wissen at Wissen Technology by foregrounding .Net and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        ".Net"
-      ],
-      "missing_resume_keywords": [
-        ".Net"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
-    "score": 54,
-    "reasons": [
-      "Matched skills: .Net",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: .Net",
-      "Preferred location: India",
-      "Experience requirement not strict"
-    ],
-    "matched_skills": [
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4479274770",
-      "title": ".Net Developer",
-      "company": "BNP Paribas",
-      "location": "Tamil Nadu, India",
-      "url": "https://in.linkedin.com/jobs/view/net-developer-at-bnp-paribas-4479274770",
-      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India Actively Hiring 2 weeks ago",
-      "tags": [
-        ".net"
-      ],
-      "published_at": "2026-11-10",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "7ed819b3ab67f38746e1373462b511ec4d1ac719"
     }
   },
   {
@@ -283,7 +331,7 @@
       "company": "SE Mentor Solutions",
       "location": "Kochi, Kerala, India",
       "url": "https://in.linkedin.com/jobs/view/net-developer-sj-iq-at-se-mentor-solutions-4489602477",
-      "description": ".NET Developer (SJ-IQ) .NET Developer (SJ-IQ) SE Mentor Solutions Kochi, Kerala, India Actively Hiring 2 weeks ago",
+      "description": ".NET Developer (SJ-IQ) .NET Developer (SJ-IQ) SE Mentor Solutions Kochi, Kerala, India Actively Hiring 3 weeks ago",
       "tags": [
         ".net"
       ],
@@ -365,19 +413,19 @@
     ],
     "job": {
       "source": "linkedin",
-      "source_id": "4436494193",
-      "title": "Senior .NET Developer",
-      "company": "Interpath",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-net-developer-at-interpath-4436494193",
-      "description": "Senior .NET Developer Senior .NET Developer Interpath Gurugram, Haryana, India 5 months ago",
+      "source_id": "4443990277",
+      "title": ".NET Developer",
+      "company": "Techies Institute",
+      "location": "Ahmedabad, Gujarat, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-at-techies-institute-4443990277",
+      "description": ".NET Developer .NET Developer Techies Institute Ahmedabad, Gujarat, India 4 months ago",
       "tags": [
         ".net"
       ],
-      "published_at": "2026-06-08",
+      "published_at": "2026-07-22",
       "remote": false,
       "metadata": {},
-      "fingerprint": "f3b8371fcf8761ead7ef0da8d1af502e26a19bcb"
+      "fingerprint": "3f7a1976079c98d12c1360637c2657f1581da718"
     }
   },
   {
@@ -410,39 +458,33 @@
     }
   },
   {
-    "score": 54,
+    "score": 50,
     "reasons": [
-      "Matched skills: SQL, C#, .Net",
-      "Search keyword hit: SQL",
+      "Matched skills: C#, .Net",
+      "Search keyword hit: C#",
+      "Preferred location: Hyderabad",
       "Experience requirement not strict"
     ],
     "matched_skills": [
-      "SQL",
       "C#",
       ".Net"
     ],
     "job": {
-      "source": "builtin",
-      "source_id": "job-card-12502611",
-      "title": "Dot Net Developer  with Healthcare",
-      "company": "Atria Group LLC",
-      "location": "",
-      "url": "https://builtin.com/job/dot-net-developer-healthcare/12502611",
-      "description": "Company Description We specialize in Staffing, Consulting, Software Development, and Training along with IT services to small to medium size companies. AG's primary objective is to help companies maximize their IT resources and meet the ever-changing IT needs and challenges. In addition, AG offers enterprise resource planning and enterprise application integration, supply-chain management, e-commerce solutions, and B2B public exchanges and B2B process integration solutions. Our company provides application analysis, design, development and programming, software engineering, systems development, testing, integration, and implementation, and management consulting services to various clients \u2013 including governmental agencies and private companies \u2013 throughout the United States and India. We provide these services in multiple computing environments and use technologies such as client/server architecture, object-oriented programming languages and tools, distributed database management systems, state-of-the-art networking, and communications infrastructures. Our honest and realistic approach to recruiting dictates that AG does not entice or lure engineers from their employers. We represent only high caliber technical professionals who have committed to making a change required by career. Job Description Responsibilities: Provide software architecture research and recommend/ implement the approved design. Good command of ..Net and produces quality code Required Skills: Strong experience as VB .Net developer Experience in MySQL and Entity Framework Experience in Kendo, Visual Studio 2012 Experience in C# and SSAS Experience in Java/J2ee Additional Information GOOD COMMUNICATION SKILLS DURATION: Long Term Contract INTERVIEW: PHONE & SKYPE Consultant must be willing to relocate anywhere in the USA",
+      "source": "linkedin",
+      "source_id": "4496334615",
+      "title": "Senior Software Engineer - C#, .Net & ASP.Net Core",
+      "company": "Wells Fargo",
+      "location": "Greater Hyderabad Area",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-c%23-net-asp-net-core-at-wells-fargo-4496334615",
+      "description": "Senior Software Engineer - C#, .Net & ASP.Net Core Senior Software Engineer - C#, .Net & ASP.Net Core Wells Fargo Greater Hyderabad Area Actively Hiring 13 hours ago",
       "tags": [
-        "4 Days Ago",
-        "Saved",
-        "Information Technology \u2022 Professional Services \u2022 Software \u2022 Consulting",
-        "Top Skills:",
-        ".Net",
-        "C#",
-        "Entity Framework",
-        "J2Ee"
+        ".net",
+        "c#"
       ],
-      "published_at": "4 Days Ago",
+      "published_at": "2026-11-30",
       "remote": false,
       "metadata": {},
-      "fingerprint": "6260c165dd731321e3f1d9f06bcafa8033f72263"
+      "fingerprint": "9e91fd48f8d2bcf2c98c655e8c1b355f7b0da888"
     }
   },
   {
@@ -473,36 +515,6 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "f9767c3aee32174788c8cffbde7202a476e9579b"
-    }
-  },
-  {
-    "score": 50,
-    "reasons": [
-      "Matched skills: C#, .Net",
-      "Search keyword hit: C#",
-      "Preferred location: India",
-      "Experience requirement not strict"
-    ],
-    "matched_skills": [
-      "C#",
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4480926092",
-      "title": "Full Stack C# .Net Software Engineer",
-      "company": "BNP Paribas",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-c%23-net-software-engineer-at-bnp-paribas-4480926092",
-      "description": "Full Stack C# .Net Software Engineer Full Stack C# .Net Software Engineer BNP Paribas Bengaluru, Karnataka, India Actively Hiring 2 weeks ago",
-      "tags": [
-        ".net",
-        "c#"
-      ],
-      "published_at": "2026-11-09",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "b5a6aaa05f6e6d696e64773d9b2f94b098f874fb"
     }
   },
   {
