@@ -106,62 +106,6 @@
     }
   },
   {
-    "score": 68,
-    "reasons": [
-      "Matched skills: SQL, C#, .Net, JavaScript",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: SQL",
-      "Preferred location: India",
-      "Role asks for 9+ years"
-    ],
-    "matched_skills": [
-      "SQL",
-      "C#",
-      ".Net",
-      "JavaScript"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4473621570",
-      "title": "Lead II - Software Engineering (.Net Developer)",
-      "company": "UST",
-      "location": "Trivandrum, Kerala, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
-      "description": "Role Description Experience: 7 to 9 years . We are looking for a highly motivated and experienced Senior .NET Developer with expertise in ASP.NET using C#. This role is ideal for a seasoned backend engineer who is passionate about expanding their skillset and transitioning into a Full Stack Developer role. You will be instrumental in building robust backend systems while actively learning and contributing to our modern front-end frameworks, specifically React. Strong emphasis on ASP.NET (Web Forms, MVC, or Core) and C#. - Proficiency in database design and development, including SQL Server (or other relational databases like PostgreSQL, MySQL), T-SQL, stored procedures, and query optimization. - Solid understanding of Object-Oriented Programming (OOP) principles, design patterns, and clean architecture. - Experience with RESTful API design and development. - Familiarity with version control systems, particularly Git. - Understanding of software testing principles (unit, integration, end-to-end testing). - A strong eagerness and proven capacity to learn and adapt to new technologies, specifically modern JavaScript frameworks like React. Experience in the financial domain or understanding of investment banking workflows. Excellent problem-solving, analytical, and debugging skills. Skills NET, C#, Microsoft SQL Server, REST, React, Git, Unit Testing",
-      "tags": [
-        "sql",
-        ".net",
-        "c#",
-        "javascript"
-      ],
-      "published_at": "2026-11-16",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target Lead II - Software Engineering (.Net Developer) at UST by foregrounding SQL, C#, .Net, JavaScript and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "SQL",
-        "C#",
-        ".Net",
-        "JavaScript"
-      ],
-      "missing_resume_keywords": [
-        "SQL",
-        "C#",
-        ".Net",
-        "JavaScript"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
     "score": 64,
     "reasons": [
       "Matched skills: SQL, C#, .Net",
@@ -208,6 +152,58 @@
       "bullet_suggestions": [
         "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
         "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 64,
+    "reasons": [
+      "Matched skills: SQL, .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: SQL",
+      "Experience fit around 4+ years"
+    ],
+    "matched_skills": [
+      "SQL",
+      ".Net"
+    ],
+    "job": {
+      "source": "builtin",
+      "source_id": "job-card-12623517",
+      "title": ".Net Developer",
+      "company": "Infomatics Inc.",
+      "location": "",
+      "url": "https://builtin.com/job/net-developer/12623517",
+      "description": "Company Description Founded in 1998, and managed by professionals with years of IT background and industry experience, Infomatics, Inc is a leading provider of technology consulting and staff augmentation services with offices in the US, India and the Middle-east. We work with many Fortune 500 enterprises. Our ability to cater to diversified IT domains has made us a preferred choice among several of our U.S. based clients. We are a minority business enterprise as certified by Michigan Minority Business Development Council (MMBDC) and have been recognized as one of the fastest growing private companies in the US by Inc-500/5000 for 4 years. Job Description US Citizens/GC Holders are encouraged to apply. Experience in working with: Visual Studio 2013 .NET Framework 4.5 MVC 5 Framework SQL Server Web Services Developer is responsible for full life cycle development and maintenance of applications supporting a wide variety of business functions. The Developer will provide technical expertise in on or more programming languages or tools and will contribute through hands on coding of new applications and enhancements to existing systems. Responsibilities may include: \u00b7 Works independently or as part of a team on the development and support of software applications. \u00b7 Works with business analysts and user communities to understand business requirements. \u00b7 Performs analysis and documentation for system design as well as on-going documentation of development. \u00b7 Codes using specific technologies and tools in keeping with current technology trends and standards. \u00b7 Performs testing of applications and performs bug fixes, working with testers and users to insure quality of code and proper application functionality. \u00b7 Provides technical support during implementation efforts, working with technical team members and with business users as required to provide troubleshooting and solutions to technical issues. \u00b7 Provide on-going post-implementation technical support of applications. \u00b7 Creates user-end documentation and may be involved in user training. Qualifications \u00b7 BS or BA degree in computer science, business administration, or related technical field or equivalent experience is required \u00b7 Minimum 5 years in application development \u00b7 Expertise in specific development languages and databases \u00b7 Experience in all phases of the software development lifecycle including analysis, design, development, testing, implementation and support. \u00b7 Ability to interact positively and effectively with employees at all levels within the organization, as well as with customers, prospects, and vendors \u00b7 Demonstrates project management skills \u00b7 Excellent oral and written communication skills Thanks and Regards Gopinath Rathi Associate Manager \u2013 US IT Recruitment Infomatics Inc., AN INC 500|5000 COMPANY 31313, Northwestern Hwy, Suite 219, Farmington Hills, MI - 48334 Direct: 248-537-9042 | Off: 248-865-0300 x 117",
+      "tags": [
+        "Yesterday",
+        "Saved",
+        "Information Technology \u2022 Professional Services \u2022 Consulting",
+        "Top Skills:",
+        ".Net",
+        ".Net Framework 4.5",
+        "Mvc 5 Framework",
+        "SQL Server"
+      ],
+      "published_at": "Yesterday",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "3ebbcafc968975cb6b92991b5874fe8b07e8dfd9"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target .Net Developer at Infomatics Inc. by foregrounding SQL, .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "SQL",
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        "SQL",
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
         "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
       ]
     }
@@ -273,7 +269,7 @@
       "company": "BNP Paribas",
       "location": "Tamil Nadu, India",
       "url": "https://in.linkedin.com/jobs/view/net-developer-at-bnp-paribas-4495502924",
-      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India Actively Hiring 4 days ago",
+      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India Actively Hiring 5 days ago",
       "tags": [
         ".net"
       ],
@@ -281,6 +277,35 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "36b77a2ded6fbd30fb5147b0899ac94fe1794442"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4473621570",
+      "title": "Lead II - Software Engineering (.Net Developer)",
+      "company": "UST",
+      "location": "Trivandrum, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
+      "description": "Lead II - Software Engineering (.Net Developer) Lead II - Software Engineering (.Net Developer) UST Trivandrum, Kerala, India Actively Hiring 2 weeks ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-11-16",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
     }
   },
   {
@@ -360,7 +385,7 @@
       "company": "UST",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://in.linkedin.com/jobs/view/net-developer-at-ust-4486024681",
-      "description": ".Net Developer .Net Developer UST Bengaluru, Karnataka, India Actively Hiring 3 weeks ago",
+      "description": ".Net Developer .Net Developer UST Bengaluru, Karnataka, India Actively Hiring 4 weeks ago",
       "tags": [
         ".net"
       ],
@@ -476,7 +501,7 @@
       "company": "Wells Fargo",
       "location": "Greater Hyderabad Area",
       "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-c%23-net-asp-net-core-at-wells-fargo-4496334615",
-      "description": "Senior Software Engineer - C#, .Net & ASP.Net Core Senior Software Engineer - C#, .Net & ASP.Net Core Wells Fargo Greater Hyderabad Area Actively Hiring 13 hours ago",
+      "description": "Senior Software Engineer - C#, .Net & ASP.Net Core Senior Software Engineer - C#, .Net & ASP.Net Core Wells Fargo Greater Hyderabad Area Actively Hiring 1 day ago",
       "tags": [
         ".net",
         "c#"
