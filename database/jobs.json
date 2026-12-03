@@ -157,58 +157,6 @@
     }
   },
   {
-    "score": 64,
-    "reasons": [
-      "Matched skills: SQL, .Net",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: SQL",
-      "Experience fit around 4+ years"
-    ],
-    "matched_skills": [
-      "SQL",
-      ".Net"
-    ],
-    "job": {
-      "source": "builtin",
-      "source_id": "job-card-12623517",
-      "title": ".Net Developer",
-      "company": "Infomatics Inc.",
-      "location": "",
-      "url": "https://builtin.com/job/net-developer/12623517",
-      "description": "Company Description Founded in 1998, and managed by professionals with years of IT background and industry experience, Infomatics, Inc is a leading provider of technology consulting and staff augmentation services with offices in the US, India and the Middle-east. We work with many Fortune 500 enterprises. Our ability to cater to diversified IT domains has made us a preferred choice among several of our U.S. based clients. We are a minority business enterprise as certified by Michigan Minority Business Development Council (MMBDC) and have been recognized as one of the fastest growing private companies in the US by Inc-500/5000 for 4 years. Job Description US Citizens/GC Holders are encouraged to apply. Experience in working with: Visual Studio 2013 .NET Framework 4.5 MVC 5 Framework SQL Server Web Services Developer is responsible for full life cycle development and maintenance of applications supporting a wide variety of business functions. The Developer will provide technical expertise in on or more programming languages or tools and will contribute through hands on coding of new applications and enhancements to existing systems. Responsibilities may include: \u00b7 Works independently or as part of a team on the development and support of software applications. \u00b7 Works with business analysts and user communities to understand business requirements. \u00b7 Performs analysis and documentation for system design as well as on-going documentation of development. \u00b7 Codes using specific technologies and tools in keeping with current technology trends and standards. \u00b7 Performs testing of applications and performs bug fixes, working with testers and users to insure quality of code and proper application functionality. \u00b7 Provides technical support during implementation efforts, working with technical team members and with business users as required to provide troubleshooting and solutions to technical issues. \u00b7 Provide on-going post-implementation technical support of applications. \u00b7 Creates user-end documentation and may be involved in user training. Qualifications \u00b7 BS or BA degree in computer science, business administration, or related technical field or equivalent experience is required \u00b7 Minimum 5 years in application development \u00b7 Expertise in specific development languages and databases \u00b7 Experience in all phases of the software development lifecycle including analysis, design, development, testing, implementation and support. \u00b7 Ability to interact positively and effectively with employees at all levels within the organization, as well as with customers, prospects, and vendors \u00b7 Demonstrates project management skills \u00b7 Excellent oral and written communication skills Thanks and Regards Gopinath Rathi Associate Manager \u2013 US IT Recruitment Infomatics Inc., AN INC 500|5000 COMPANY 31313, Northwestern Hwy, Suite 219, Farmington Hills, MI - 48334 Direct: 248-537-9042 | Off: 248-865-0300 x 117",
-      "tags": [
-        "Yesterday",
-        "Saved",
-        "Information Technology \u2022 Professional Services \u2022 Consulting",
-        "Top Skills:",
-        ".Net",
-        ".Net Framework 4.5",
-        "Mvc 5 Framework",
-        "SQL Server"
-      ],
-      "published_at": "Yesterday",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "3ebbcafc968975cb6b92991b5874fe8b07e8dfd9"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target .Net Developer at Infomatics Inc. by foregrounding SQL, .Net and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "SQL",
-        ".Net"
-      ],
-      "missing_resume_keywords": [
-        "SQL",
-        ".Net"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
     "score": 58,
     "reasons": [
       "Matched skills: .Net",
@@ -264,12 +212,83 @@
     ],
     "job": {
       "source": "linkedin",
+      "source_id": "4495364498",
+      "title": ".Net Developer",
+      "company": "Wissen Technology",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-at-wissen-technology-4495364498",
+      "description": ".Net Developer .Net Developer Wissen Technology Pune Division, Maharashtra, India Actively Hiring 4 days ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-11-28",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "c62c23afe2877f9efd6c8ca056dab88d24cb30ad"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target .Net Developer at Wissen Technology by foregrounding .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4495282761",
+      "title": ".NET Developer",
+      "company": "Aadvik tech services",
+      "location": "Jaipur, Rajasthan, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-at-aadvik-tech-services-4495282761",
+      "description": ".NET Developer .NET Developer Aadvik tech services Jaipur, Rajasthan, India 6 days ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-11-26",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "d5726a741b34b1be3adc2f82c3586a47680fbfc0"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
       "source_id": "4495502924",
       "title": ".Net Developer",
       "company": "BNP Paribas",
       "location": "Tamil Nadu, India",
       "url": "https://in.linkedin.com/jobs/view/net-developer-at-bnp-paribas-4495502924",
-      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India Actively Hiring 5 days ago",
+      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India Actively Hiring 6 days ago",
       "tags": [
         ".net"
       ],
@@ -487,36 +506,6 @@
     "reasons": [
       "Matched skills: C#, .Net",
       "Search keyword hit: C#",
-      "Preferred location: Hyderabad",
-      "Experience requirement not strict"
-    ],
-    "matched_skills": [
-      "C#",
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4496334615",
-      "title": "Senior Software Engineer - C#, .Net & ASP.Net Core",
-      "company": "Wells Fargo",
-      "location": "Greater Hyderabad Area",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-c%23-net-asp-net-core-at-wells-fargo-4496334615",
-      "description": "Senior Software Engineer - C#, .Net & ASP.Net Core Senior Software Engineer - C#, .Net & ASP.Net Core Wells Fargo Greater Hyderabad Area Actively Hiring 1 day ago",
-      "tags": [
-        ".net",
-        "c#"
-      ],
-      "published_at": "2026-11-30",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "9e91fd48f8d2bcf2c98c655e8c1b355f7b0da888"
-    }
-  },
-  {
-    "score": 50,
-    "reasons": [
-      "Matched skills: C#, .Net",
-      "Search keyword hit: C#",
       "Preferred location: India",
       "Experience requirement not strict"
     ],
@@ -561,7 +550,7 @@
       "company": "Leadrat Real Estate CRM - Dubai | India",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-net-c%23-at-leadrat-real-estate-crm-dubai-india-4474285326",
-      "description": "Senior Software Engineer \u2013 .NET / C# Senior Software Engineer \u2013 .NET / C# Leadrat Real Estate CRM - Dubai | India Bengaluru, Karnataka, India Be an early applicant 1 month ago",
+      "description": "Senior Software Engineer \u2013 .NET / C# Senior Software Engineer \u2013 .NET / C# Leadrat Real Estate CRM - Dubai | India Bengaluru, Karnataka, India Actively Hiring 1 month ago",
       "tags": [
         ".net",
         "c#"
@@ -600,6 +589,41 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "7a0707609683d5e460a1e871e466e01284d9ace2"
+    }
+  },
+  {
+    "score": 48,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Experience fit around 3+ years"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "builtin",
+      "source_id": "job-card-12751733",
+      "title": ".Net Developer",
+      "company": "All Native Group",
+      "location": "",
+      "url": "https://builtin.com/job/net-developer/12751733",
+      "description": "Summary All Native Group, a division of Ho Chunk Incorporated, is seeking a .Net Developer to Develop and maintain the web applications and services that support a federal law enforcement mission, as part of the client's enterprise applications team. The team provides design, development, implementation and maintenance of the client's mission-critical application systems in a fast-paced environment that values innovation, adaptability to emerging technology, and secure, mission-aligned delivery. This opportunity is for proposed work and any offer of employment is subject to contract award. Essential Functions Develop and maintain web applications and services using the Microsoft .NET framework (ASP.NET, .NET Core). Write and review code, and troubleshoot and resolve application issues. Work with project teams to implement requirements and support application deployments using SDLC, Agile and DevOps practices. Provide occasional off-hours and weekend support for scheduled deployments and major special events, with advance notice. Take part in a four-week transition overlap with the outgoing team, including knowledge transfer sessions, shadowing, and review of existing documentation and procedures. Document your work and provide limited cross-training to teammates, following client IT policies. Report accomplishments, issues and planned work for the monthly progress report delivered to the Contracting Officer's Representative (COR). Notify your manager promptly of any issue affecting performance. Competencies 5+ years of software development experience, including 3+ years with .NET technologies (ASP.NET, .NET Core). Microsoft certification. Experience in a federal or law enforcement environment. Supervisory Responsibility None for this position Physical Demands The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this job. Must be able to remain in a stationary position 75% of the time. Occasionally moves about inside the office to access file cabinets, office machinery, etc. Constantly operates a computer and other office productivity machinery, such as a calculator, copy machine, and computer printer. Expresses or exchanges ideas by means of the spoken word.\u00a0\u00a0Those activities in which they must convey detailed or important spoken instructions to other workers accurately, loudly or quickly. Frequently moves standard office equipment up to 25 pounds. Must be able to work indoor conditions 90% of the time. While performing the duties of this job, the employee is regularly required to talk or hear. The employee frequently is required to stand; walk; use hands to finger, handle or feel; and reach with hands and arms. Position Type/Expected Hours of Work This is a full-time position with flexible hours based on mission requirements. Travel No travel is expected for this position. Education Bachelor's degree. Drug Free Workplace All Native Group is a Drug Free Workplace. It is our policy that all new hires must successfully complete a pre-employment drug screen as a condition of employment. In addition, all employees are subject to random drug screens throughout the term of their employment with All Native Group. Security Clearance None AAP/EEO Statement All Native Group is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran. However, preference may be extended to persons of Indian descent in accordance with applicable laws. About Ho-Chunk, Inc. & All Native Group Ho-Chunk, Inc. is an award-winning economic development corporation of the Winnebago Tribe of Nebraska. Our mission is to provide long-term economic development for the Winnebago Tribe and job opportunities for Tribal members. All Native Group is a network of small businesses that support the critical missions of various U.S. Government customers. Our capabilities include telecommunications, health, logistics, specialized training, professional services, and IT solutions. Since earning our first federal contract in 2004, we have continued to grow and diversify our services while maintaining a strong commitment to excellence. As a tribally owned organization, All Native Group operates multiple subsidiary businesses, providing clients with the advantages of working with a small business while leveraging the resources and expertise of a larger, established company.\u00a0Our work is guided by our core NATIVE values: Native American Owned & Proud \u2013 Serving the Winnebago Tribe of Nebraska. Accountable \u2013 To always do what\u2019s right. Team-Focused \u2013 For inclusive progress. Innovative \u2013 In creating solutions. Visionary \u2013 In our purpose and direction. Excellence \u2013 Through learning and performance. Other Duties Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee for this job. Duties, responsibilities, and activities may change at any time with or without notice.",
+      "tags": [
+        "Yesterday",
+        "Saved",
+        "Information Technology \u2022 Logistics \u2022 Professional Services \u2022 Cybersecurity",
+        "Top Skills:",
+        ".Net Core",
+        ".Net Framework",
+        "Agile",
+        "Asp.Net"
+      ],
+      "published_at": "Yesterday",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "a79320acd60aae675e80eab616d57d34a5aed3dd"
     }
   }
 ]

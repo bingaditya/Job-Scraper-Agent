@@ -73,33 +73,30 @@
     }
   },
   {
-    "job_id": "3ebbcafc968975cb6b92991b5874fe8b07e8dfd9",
-    "title": ".Net Developer",
-    "company": "Infomatics Inc.",
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target .Net Developer at Infomatics Inc. by foregrounding SQL, .Net and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "SQL",
-        ".Net"
-      ],
-      "missing_resume_keywords": [
-        "SQL",
-        ".Net"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
     "job_id": "f13123ef4b0307ae00083df6463ac78f65781e40",
     "title": "Senior .Net Developer",
     "company": "ARS Traffic & Transport Technology (India)",
     "resume_suggestion": {
       "mode": "rules",
       "summary": "Target Senior .Net Developer at ARS Traffic & Transport Technology (India) by foregrounding .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "job_id": "c62c23afe2877f9efd6c8ca056dab88d24cb30ad",
+    "title": ".Net Developer",
+    "company": "Wissen Technology",
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target .Net Developer at Wissen Technology by foregrounding .Net and mirroring the role language without adding new claims.",
       "keywords_to_emphasize": [
         ".Net"
       ],
