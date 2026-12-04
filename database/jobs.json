@@ -1,60 +1,62 @@
 [
   {
-    "score": 100,
+    "score": 78,
     "reasons": [
-      "Matched skills: SQL, C#, .Net, Html, CSS",
-      "Search keyword hit: SQL",
-      "Preferred location: India",
+      "Matched skills: Python, SQL, C#, .Net, Html",
+      "Search keyword hit: Python",
       "Experience requirement not strict"
     ],
     "matched_skills": [
+      "Python",
       "SQL",
       "C#",
       ".Net",
-      "Html",
-      "CSS",
-      "JavaScript"
+      "Html"
     ],
     "job": {
-      "source": "linkedin",
-      "source_id": "4450710892",
-      "title": "Dotnet Developer\nJaipur",
-      "company": "VertexPlus",
-      "location": "Jaipur, Rajasthan, India",
-      "url": "https://in.linkedin.com/jobs/view/dotnet-developer%0Ajaipur-at-vertexplus-4450710892",
-      "description": "Description Hello, Greetings of the day..!! Currently we are hiring for dotnet developer, Below are the details. Role: Dotnet Developer Experience: 1+ Year Key Responsibilities Develop, test, and maintain applications using .NET / .NET Core / ASP.NET MVC / Web API Write clean, scalable, and efficient code following best practices Participate in requirement analysis and design discussions Debug, troubleshoot, and resolve application issues Collaborate with front-end developers, QA teams, and other stakeholders Work with databases to design and optimize queries Maintain documentation for code, processes, and workflows Ensure application performance, quality, and responsiveness Required Skills Strong knowledge of C# and .NET Framework / .NET Core Experience with ASP.NET MVC, Web API, or .NET Core APIs Basic understanding of HTML, CSS, JavaScript Hands-on experience with SQL Server / MySQL Knowledge of Entity Framework / LINQ Familiarity with RESTful APIs Understanding of OOP concepts and design patterns Basic knowledge of Git or version control systems",
+      "source": "builtin",
+      "source_id": "job-card-12853019",
+      "title": "Full Stack Engineer (.NET/SQL/Oracle) - Associate",
+      "company": "Deutsche Bank",
+      "location": "",
+      "url": "https://builtin.com/job/full-stack-engineer-net-sql-oracle-associate/12853019",
+      "description": "Job Description: Job Title: Fullstack Developer .Net/SQLServer/Oracle Location: Bangalore, India Role Description \u2022 We are looking for Technology Specialist role is part of the DWS Technology team and interacts directly with the various business groups worldwide, e.g. Global Client Group, Trading, Risk, Compliance and Finance as well as various technology and operations teams. \u2022 You will be primarily responsible for the development & implementation of client reporting change requests from the solutions reporting area. What we\u2019ll offer you As part of our flexible scheme, here are just some of the benefits that you\u2019ll enjoy \u2022 Best in class leave policy \u2022 Gender neutral parental leaves \u2022 100% reimbursement under childcare assistance benefit (gender neutral) \u2022 Sponsorship for Industry relevant certifications and education \u2022 Employee Assistance Program for you and your family members \u2022 Comprehensive Hospitalization Insurance for you and your dependents \u2022 Accident and Term life Insurance \u2022 Complementary Health screening for 35 yrs. and above Your key responsibilities \u2022 Work with various front office / middle office teams to define business challenges and translate these into business and functional requirements specifications \u2022 Develop and maintain standard project artifacts, including test cases and project plans \u2022 Work with development teams, data management and architects to design and implement technology solutions with a high level of quality, flexibility and scalability \u2022 Analyze and document current system flows and processes to create transparency about the complexity and interdependence between systems and data For internal use only \u2022 Coordinate and document change requests from the requirement to implementation \u2022 Work with the Client Reporting department to analyze and develop new client reports \u2022 Conduct system testing and coordinate end-user testing and plan the rollout Your skills and experience \u2022 Experience working with SQL, XML, JSON, complex data/technical architecture. \u2022 Experience in using programming languages like Python, VBA, .Net, C# \u2022 Advanced knowledge of MS applications (Excel, Word, PowerPoint and Access, Visio) \u2022 Experience in data analysis and knowledge in Asset Management business \u2022 Good understanding of SDLC and Agile methodologies \u2022 Good understanding of trading, portfolio management, assets and asset classes (Fixed Income and Equities) \u2022 Demonstrated experience with typical Business Analyst deliverables: business requirements, functional specifications, system/workflow diagrams, documentation and execution of functional test plans. \u2022 Excellent communication skills; fluent English (written and verbal) How we\u2019ll support you \u2022 Training and development to help you excel in your career \u2022 Coaching and support from experts in your team \u2022 A culture of continuous learning to aid progression \u2022 A range of flexible benefits that you can tailor to suit your needs About us and our teams Please visit our company website for further information: https://www.db.com/company/company.html We at DWS are committed to creating a diverse and inclusive workplace, one that embraces dialogue and diverse views, and treats everyone fairly to drive a high-performance culture. The value we create for our clients and investors is based on our ability to bring together various perspectives from all over the world and from different backgrounds. It is our experience that teams perform better and deliver improved outcomes when they are able to incorporate a wide range of perspectives. We call this #ConnectingTheDots.",
       "tags": [
-        "sql",
-        ".net",
-        "c#",
-        "javascript"
+        "3 Hours Ago",
+        "Saved",
+        "Fintech \u2022 Financial Services",
+        "Top Skills:",
+        ".Net",
+        "C#",
+        "JSON",
+        "Microsoft Access"
       ],
-      "published_at": "2026-08-07",
+      "published_at": "3 Hours Ago",
       "remote": false,
       "metadata": {},
-      "fingerprint": "bae448b8cef31d6e0a23958a39611bcfa1d5a0c7"
+      "fingerprint": "c4a6489831de56156804254f6b51075ea18c507d"
     },
     "resume_suggestion": {
       "mode": "rules",
-      "summary": "Target Dotnet Developer\nJaipur at VertexPlus by foregrounding SQL, C#, .Net, Html, CSS and mirroring the role language without adding new claims.",
+      "summary": "Target Full Stack Engineer (.NET/SQL/Oracle) - Associate at Deutsche Bank by foregrounding Python, SQL, C#, .Net, Html and mirroring the role language without adding new claims.",
       "keywords_to_emphasize": [
+        "Python",
         "SQL",
         "C#",
         ".Net",
-        "Html",
-        "CSS"
+        "Html"
       ],
       "missing_resume_keywords": [
+        "Python",
         "SQL",
         "C#",
         ".Net",
-        "Html",
-        "CSS"
+        "Html"
       ],
       "bullet_suggestions": [
+        "Rewrite one impact bullet to connect Python to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
         "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
       ]
     }
   },
@@ -100,62 +102,6 @@
         ".Net"
       ],
       "bullet_suggestions": [
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
-    "score": 68,
-    "reasons": [
-      "Matched skills: SQL, C#, .Net, JavaScript",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: SQL",
-      "Preferred location: India",
-      "Role asks for 9+ years"
-    ],
-    "matched_skills": [
-      "SQL",
-      "C#",
-      ".Net",
-      "JavaScript"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4473621570",
-      "title": "Lead II - Software Engineering (.Net Developer)",
-      "company": "UST",
-      "location": "Trivandrum, Kerala, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
-      "description": "Role Description Experience: 7 to 9 years . We are looking for a highly motivated and experienced Senior .NET Developer with expertise in ASP.NET using C#. This role is ideal for a seasoned backend engineer who is passionate about expanding their skillset and transitioning into a Full Stack Developer role. You will be instrumental in building robust backend systems while actively learning and contributing to our modern front-end frameworks, specifically React. Strong emphasis on ASP.NET (Web Forms, MVC, or Core) and C#. - Proficiency in database design and development, including SQL Server (or other relational databases like PostgreSQL, MySQL), T-SQL, stored procedures, and query optimization. - Solid understanding of Object-Oriented Programming (OOP) principles, design patterns, and clean architecture. - Experience with RESTful API design and development. - Familiarity with version control systems, particularly Git. - Understanding of software testing principles (unit, integration, end-to-end testing). - A strong eagerness and proven capacity to learn and adapt to new technologies, specifically modern JavaScript frameworks like React. Experience in the financial domain or understanding of investment banking workflows. Excellent problem-solving, analytical, and debugging skills. Skills NET, C#, Microsoft SQL Server, REST, React, Git, Unit Testing",
-      "tags": [
-        "sql",
-        ".net",
-        "c#",
-        "javascript"
-      ],
-      "published_at": "2026-11-16",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target Lead II - Software Engineering (.Net Developer) at UST by foregrounding SQL, C#, .Net, JavaScript and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "SQL",
-        "C#",
-        ".Net",
-        "JavaScript"
-      ],
-      "missing_resume_keywords": [
-        "SQL",
-        "C#",
-        ".Net",
-        "JavaScript"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
         "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
         "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
       ]
@@ -213,57 +159,6 @@
     }
   },
   {
-    "score": 64,
-    "reasons": [
-      "Matched skills: Azure, C#, .Net",
-      "Search keyword hit: Azure",
-      "Preferred location: India",
-      "Experience requirement not strict"
-    ],
-    "matched_skills": [
-      "Azure",
-      "C#",
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4306129222",
-      "title": "Dotnet Developer",
-      "company": "VAYUZ Technologies",
-      "location": "Coimbatore, Tamil Nadu, India",
-      "url": "https://in.linkedin.com/jobs/view/dotnet-developer-at-vayuz-technologies-4306129222",
-      "description": "Performs implementation of high level design and specifications. Develops low level design, class diagrams, flow charts. Performs Unit testing of individually developed components and fix errors, if any Assist in preparation of design, technical reference & operational documentation, packaging document in collaboration with the Lead. Strives for technology innovation in terms of exploring new and efficient ways of writing code Is responsible for writing simple, reusable code by following coding standards Ensure proper documentation of implementation and reviews. Ensure timely follow ups and escalations with leads with respect to any process gaps/risks/impediments. Skills:- ASP.NET, C# and Microsoft Windows Azure",
-      "tags": [
-        "azure",
-        ".net",
-        "c#"
-      ],
-      "published_at": "2025-09-30",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "84ce8f1b56bb86d0f392eb9238338c8fe555383f"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target Dotnet Developer at VAYUZ Technologies by foregrounding Azure, C#, .Net and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "Azure",
-        "C#",
-        ".Net"
-      ],
-      "missing_resume_keywords": [
-        "Azure",
-        "C#",
-        ".Net"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect Azure to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
     "score": 58,
     "reasons": [
       "Matched skills: .Net",
@@ -290,39 +185,90 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "f13123ef4b0307ae00083df6463ac78f65781e40"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target Senior .Net Developer at ARS Traffic & Transport Technology (India) by foregrounding .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
     }
   },
   {
-    "score": 56,
+    "score": 54,
     "reasons": [
-      "Matched skills: SQL, C#, .Net",
-      "Preferred title match: Full Stack Developer",
-      "Search keyword hit: SQL",
-      "Preferred location: Pune",
-      "Role asks for 8+ years"
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
     ],
     "matched_skills": [
-      "SQL",
-      "C#",
       ".Net"
     ],
     "job": {
       "source": "linkedin",
-      "source_id": "4455316930",
-      "title": "Dot Net Full Stack Developer",
-      "company": "FIS",
-      "location": "Pune/Pimpri-Chinchwad Area",
-      "url": "https://in.linkedin.com/jobs/view/dot-net-full-stack-developer-at-fis-4455316930",
-      "description": "Position Type Full time Type Of Hire Experienced (relevant combo of work and education) Education Desired Bachelor of Information Technology Dot Net Full Stack Developer \u2013 6 to 8 Yrs of Experience \u2013 Pune Location \u2013 General Shift About The Role As a Senior Software Engineer, you will design, build, and support high-performance backend solutions for a complex trading platform environment. You will work closely with product, business, quality engineering, and operations teams to deliver scalable, secure, and reliable applications that support critical business functions. Success in this role requires strong software engineering expertise, analytical thinking, and the ability to translate business requirements into robust technical solutions. What You Will Be Doing Design, develop, test, implement, maintain, and support enterprise-grade software applications and services Analyze business requirements and translate them into scalable, maintainable technical solutions Develop high-quality backend applications using C#, .NET Framework, .NET Core, and .NET 8+ Build and maintain RESTful APIs, web services, and microservices-based solutions Collaborate with product owners, business analysts, QA, and DevOps teams throughout the delivery lifecycle Participate in architecture reviews, solution design discussions, and application modernization initiatives Optimize application performance, scalability, availability, and reliability across distributed systems Create and maintain technical specifications, design documentation, and implementation artifacts Troubleshoot production issues, perform root cause analysis, and drive timely resolutions Conduct code reviews, promote engineering best practices, and mentor less experienced developers Lead small to medium-sized development initiatives and coordinate technical deliverables Contribute to Agile ceremonies and support continuous improvement across development teams What You Will Bring Typically requires 6 to 8 years of professional software engineering experience Experience designing and developing enterprise software applications using C#, .NET Framework, .NET Core, and .NET 8+ Strong knowledge of ASP.NET, Web API development, and REST-based integrations Hands-on experience with unit testing frameworks such as xUnit, NUnit, or MSTest Experience working with relational databases such as SQL Server, Oracle, or similar database technologies Strong understanding of microservices architecture, distributed systems, and modern software design principles Experience with Git-based source control and collaborative development practices Strong understanding of Software Development Life Cycle (SDLC) methodologies including Agile, Iterative, and Waterfall Proven analytical, problem-solving, debugging, and technical troubleshooting skills Ability to create technical documentation, solution designs, and implementation plans Excellent verbal and written communication skills with the ability to collaborate across technical and business teams. Nice To Have Skills/knowledge Exposure to Java or Perl development environments Experience supporting trading platforms, financial technology applications, or transaction-processing systems Experience managing multiple priorities and working across concurrent initiatives Experience providing technical leadership, mentoring, and team support Ability to resolve production issues with urgency and a strong customer-focused mindset What We Offer You At FIS, we are as committed to growing our employees\u2019 careers as our own business. We offer~ Opportunities to innovate in fintech Inclusive and diverse team atmosphere Professional and personal development Resources to contribute to your community Competitive salary and benefits Privacy Statement FIS is committed to protecting the privacy and security of all personal information that we process in order to provide services to our clients. For specific information on how FIS protects personal information online, please see the Online Privacy Notice. Sourcing Model Recruitment at FIS works primarily on a direct sourcing model; a relatively small portion of our hiring is through recruitment agencies. FIS does not accept resumes from recruitment agencies which are not on the preferred supplier list and is not responsible for any related fees for resumes submitted to job postings, our employees, or any other part of our company. #pridepass",
+      "source_id": "4495364498",
+      "title": ".Net Developer",
+      "company": "Wissen Technology",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-at-wissen-technology-4495364498",
+      "description": ".Net Developer .Net Developer Wissen Technology Pune Division, Maharashtra, India Actively Hiring 6 days ago",
       "tags": [
-        "sql",
-        ".net",
-        "c#"
+        ".net"
       ],
-      "published_at": "2026-11-21",
+      "published_at": "2026-11-28",
       "remote": false,
       "metadata": {},
-      "fingerprint": "2efcf67377535b627fbdd01040c5a836f0903046"
+      "fingerprint": "c62c23afe2877f9efd6c8ca056dab88d24cb30ad"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target .Net Developer at Wissen Technology by foregrounding .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4495282761",
+      "title": ".NET Developer",
+      "company": "Aadvik tech services",
+      "location": "Jaipur, Rajasthan, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-at-aadvik-tech-services-4495282761",
+      "description": ".NET Developer .NET Developer Aadvik tech services Jaipur, Rajasthan, India 1 week ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-11-26",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "d5726a741b34b1be3adc2f82c3586a47680fbfc0"
     }
   },
   {
@@ -352,6 +298,35 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "36b77a2ded6fbd30fb5147b0899ac94fe1794442"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4473621570",
+      "title": "Lead II - Software Engineering (.Net Developer)",
+      "company": "UST",
+      "location": "Trivandrum, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
+      "description": "Lead II - Software Engineering (.Net Developer) Lead II - Software Engineering (.Net Developer) UST Trivandrum, Kerala, India Actively Hiring 2 weeks ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-11-16",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
     }
   },
   {
@@ -410,6 +385,35 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "db22f23f51470a53230e976a60185a2235cc05ec"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4486968418",
+      "title": "Senior .NET Developer",
+      "company": "WTW",
+      "location": "Kolkata, West Bengal, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-net-developer-at-wtw-4486968418",
+      "description": "Senior .NET Developer Senior .NET Developer WTW Kolkata, West Bengal, India Actively Hiring 4 weeks ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-11-06",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "a4d9b040f47f831fa92ca66ff9487d672febe1cb"
     }
   },
   {
@@ -548,7 +552,7 @@
       "company": "Leadrat Real Estate CRM - Dubai | India",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-net-c%23-at-leadrat-real-estate-crm-dubai-india-4474285326",
-      "description": "Senior Software Engineer \u2013 .NET / C# Senior Software Engineer \u2013 .NET / C# Leadrat Real Estate CRM - Dubai | India Bengaluru, Karnataka, India Actively Hiring 1 month ago",
+      "description": "Senior Software Engineer \u2013 .NET / C# Senior Software Engineer \u2013 .NET / C# Leadrat Real Estate CRM - Dubai | India Bengaluru, Karnataka, India Be an early applicant 2 months ago",
       "tags": [
         ".net",
         "c#"
@@ -587,76 +591,6 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "7a0707609683d5e460a1e871e466e01284d9ace2"
-    }
-  },
-  {
-    "score": 48,
-    "reasons": [
-      "Matched skills: Azure, SQL, C#, .Net",
-      "Search keyword hit: Azure",
-      "Preferred location: India",
-      "Role asks for 10+ years"
-    ],
-    "matched_skills": [
-      "Azure",
-      "SQL",
-      "C#",
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4484949044",
-      "title": "Dotnet Developer",
-      "company": "Saxo Bank",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://in.linkedin.com/jobs/view/dotnet-developer-at-saxo-bank-4484949044",
-      "description": "Location: Gurugram (Onsite) We are looking for a Software Engineer with 6\u201310 years of experience to join our Regulatory Reporting team. The ideal candidate will have strong expertise in developing enterprise applications and a passion for building scalable, high-quality solutions. Key Responsibilities Design, develop, and maintain applications using C# and .NET technologies. Collaborate with business and technology stakeholders to deliver solutions. Develop APIs, microservices, and event-driven integrations. Support production systems and drive continuous improvements. Participate in solution design, code reviews, and Agile delivery processes. Required Skills 6\u201310 years of software development experience. Strong hands-on experience with C#, .NET/.NET Core, and SQL Server. Experience with REST APIs, microservices, and Kafka. Knowledge of Azure Cloud and CI/CD practices. Strong analytical and problem-solving skills. Preferred Experience in financial services, capital markets, or regulatory reporting. Exposure to cloud-native architectures and DevOps practices. Join us in building modern, scalable platforms that support critical regulatory reporting and business processes. We get curious people invested in the world When you work at Saxo, you become a Saxonian and part of a purpose-driven organisation, where good ideas are always taken seriously, and where you can make a true impact. We are invested in your development, and you can expect a robust career from day one when you join Saxo \u2013 no matter which role you take on. You will join 2,500 other ambitious colleagues across 11 countries and become part of an international organisation. Working in Saxo, you will get to meet colleagues from many different cultures and backgrounds, and you should know that we value diversity and inclusion and see it as a genuine source of strength to drive growth, foster innovation and position us for long-term success. We encourage an open feedback culture and supportive team environments enabling employees to grow and fulfil their career aspirations. When you bring passion, curiosity, drive and team spirit, your learning journey will be dynamic and your career opportunities in Saxo will be immense. At Saxo we don\u2019t just offer a job \u2013 we offer an opportunity to invest in your future! How To Apply Click here to create an account and upload your resume and a short motivation. We look forward to getting to know you better!",
-      "tags": [
-        "azure",
-        "sql",
-        ".net",
-        "c#",
-        "ci/cd"
-      ],
-      "published_at": "2026-11-19",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "4826128f8cf743b3ead77f54f1e4830636225fb0"
-    }
-  },
-  {
-    "score": 48,
-    "reasons": [
-      "Matched skills: .Net",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: .Net",
-      "Experience fit around 3+ years"
-    ],
-    "matched_skills": [
-      ".Net"
-    ],
-    "job": {
-      "source": "builtin",
-      "source_id": "job-card-12751733",
-      "title": ".Net Developer",
-      "company": "All Native Group",
-      "location": "",
-      "url": "https://builtin.com/job/net-developer/12751733",
-      "description": "Summary All Native Group, a division of Ho Chunk Incorporated, is seeking a .Net Developer to Develop and maintain the web applications and services that support a federal law enforcement mission, as part of the client's enterprise applications team. The team provides design, development, implementation and maintenance of the client's mission-critical application systems in a fast-paced environment that values innovation, adaptability to emerging technology, and secure, mission-aligned delivery. This opportunity is for proposed work and any offer of employment is subject to contract award. Essential Functions Develop and maintain web applications and services using the Microsoft .NET framework (ASP.NET, .NET Core). Write and review code, and troubleshoot and resolve application issues. Work with project teams to implement requirements and support application deployments using SDLC, Agile and DevOps practices. Provide occasional off-hours and weekend support for scheduled deployments and major special events, with advance notice. Take part in a four-week transition overlap with the outgoing team, including knowledge transfer sessions, shadowing, and review of existing documentation and procedures. Document your work and provide limited cross-training to teammates, following client IT policies. Report accomplishments, issues and planned work for the monthly progress report delivered to the Contracting Officer's Representative (COR). Notify your manager promptly of any issue affecting performance. Competencies 5+ years of software development experience, including 3+ years with .NET technologies (ASP.NET, .NET Core). Microsoft certification. Experience in a federal or law enforcement environment. Supervisory Responsibility None for this position Physical Demands The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this job. Must be able to remain in a stationary position 75% of the time. Occasionally moves about inside the office to access file cabinets, office machinery, etc. Constantly operates a computer and other office productivity machinery, such as a calculator, copy machine, and computer printer. Expresses or exchanges ideas by means of the spoken word.\u00a0\u00a0Those activities in which they must convey detailed or important spoken instructions to other workers accurately, loudly or quickly. Frequently moves standard office equipment up to 25 pounds. Must be able to work indoor conditions 90% of the time. While performing the duties of this job, the employee is regularly required to talk or hear. The employee frequently is required to stand; walk; use hands to finger, handle or feel; and reach with hands and arms. Position Type/Expected Hours of Work This is a full-time position with flexible hours based on mission requirements. Travel No travel is expected for this position. Education Bachelor's degree. Drug Free Workplace All Native Group is a Drug Free Workplace. It is our policy that all new hires must successfully complete a pre-employment drug screen as a condition of employment. In addition, all employees are subject to random drug screens throughout the term of their employment with All Native Group. Security Clearance None AAP/EEO Statement All Native Group is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran. However, preference may be extended to persons of Indian descent in accordance with applicable laws. About Ho-Chunk, Inc. & All Native Group Ho-Chunk, Inc. is an award-winning economic development corporation of the Winnebago Tribe of Nebraska. Our mission is to provide long-term economic development for the Winnebago Tribe and job opportunities for Tribal members. All Native Group is a network of small businesses that support the critical missions of various U.S. Government customers. Our capabilities include telecommunications, health, logistics, specialized training, professional services, and IT solutions. Since earning our first federal contract in 2004, we have continued to grow and diversify our services while maintaining a strong commitment to excellence. As a tribally owned organization, All Native Group operates multiple subsidiary businesses, providing clients with the advantages of working with a small business while leveraging the resources and expertise of a larger, established company.\u00a0Our work is guided by our core NATIVE values: Native American Owned & Proud \u2013 Serving the Winnebago Tribe of Nebraska. Accountable \u2013 To always do what\u2019s right. Team-Focused \u2013 For inclusive progress. Innovative \u2013 In creating solutions. Visionary \u2013 In our purpose and direction. Excellence \u2013 Through learning and performance. Other Duties Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee for this job. Duties, responsibilities, and activities may change at any time with or without notice.",
-      "tags": [
-        "2 Days Ago",
-        "Saved",
-        "Information Technology \u2022 Logistics \u2022 Professional Services \u2022 Cybersecurity",
-        "Top Skills:",
-        ".Net Core",
-        ".Net Framework",
-        "Agile",
-        "Asp.Net"
-      ],
-      "published_at": "2 Days Ago",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "a79320acd60aae675e80eab616d57d34a5aed3dd"
     }
   }
 ]
