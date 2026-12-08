@@ -1,5 +1,64 @@
 [
   {
+    "score": 100,
+    "reasons": [
+      "Matched skills: SQL, C#, .Net, Html, CSS",
+      "Search keyword hit: SQL",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      "SQL",
+      "C#",
+      ".Net",
+      "Html",
+      "CSS",
+      "JavaScript"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4450710892",
+      "title": "Dotnet Developer\nJaipur",
+      "company": "VertexPlus",
+      "location": "Jaipur, Rajasthan, India",
+      "url": "https://in.linkedin.com/jobs/view/dotnet-developer%0Ajaipur-at-vertexplus-4450710892",
+      "description": "Description Hello, Greetings of the day..!! Currently we are hiring for dotnet developer, Below are the details. Role: Dotnet Developer Experience: 1+ Year Key Responsibilities Develop, test, and maintain applications using .NET / .NET Core / ASP.NET MVC / Web API Write clean, scalable, and efficient code following best practices Participate in requirement analysis and design discussions Debug, troubleshoot, and resolve application issues Collaborate with front-end developers, QA teams, and other stakeholders Work with databases to design and optimize queries Maintain documentation for code, processes, and workflows Ensure application performance, quality, and responsiveness Required Skills Strong knowledge of C# and .NET Framework / .NET Core Experience with ASP.NET MVC, Web API, or .NET Core APIs Basic understanding of HTML, CSS, JavaScript Hands-on experience with SQL Server / MySQL Knowledge of Entity Framework / LINQ Familiarity with RESTful APIs Understanding of OOP concepts and design patterns Basic knowledge of Git or version control systems",
+      "tags": [
+        "sql",
+        ".net",
+        "c#",
+        "javascript"
+      ],
+      "published_at": "2026-08-07",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "bae448b8cef31d6e0a23958a39611bcfa1d5a0c7"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target Dotnet Developer\nJaipur at VertexPlus by foregrounding SQL, C#, .Net, Html, CSS and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "SQL",
+        "C#",
+        ".Net",
+        "Html",
+        "CSS"
+      ],
+      "missing_resume_keywords": [
+        "SQL",
+        "C#",
+        ".Net",
+        "Html",
+        "CSS"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
     "score": 78,
     "reasons": [
       "Matched skills: Python, SQL, C#, .Net, Html",
@@ -22,7 +81,7 @@
       "url": "https://builtin.com/job/full-stack-engineer-net-sql-oracle-associate/12853019",
       "description": "Job Description: Job Title: Fullstack Developer .Net/SQLServer/Oracle Location: Bangalore, India Role Description \u2022 We are looking for Technology Specialist role is part of the DWS Technology team and interacts directly with the various business groups worldwide, e.g. Global Client Group, Trading, Risk, Compliance and Finance as well as various technology and operations teams. \u2022 You will be primarily responsible for the development & implementation of client reporting change requests from the solutions reporting area. What we\u2019ll offer you As part of our flexible scheme, here are just some of the benefits that you\u2019ll enjoy \u2022 Best in class leave policy \u2022 Gender neutral parental leaves \u2022 100% reimbursement under childcare assistance benefit (gender neutral) \u2022 Sponsorship for Industry relevant certifications and education \u2022 Employee Assistance Program for you and your family members \u2022 Comprehensive Hospitalization Insurance for you and your dependents \u2022 Accident and Term life Insurance \u2022 Complementary Health screening for 35 yrs. and above Your key responsibilities \u2022 Work with various front office / middle office teams to define business challenges and translate these into business and functional requirements specifications \u2022 Develop and maintain standard project artifacts, including test cases and project plans \u2022 Work with development teams, data management and architects to design and implement technology solutions with a high level of quality, flexibility and scalability \u2022 Analyze and document current system flows and processes to create transparency about the complexity and interdependence between systems and data For internal use only \u2022 Coordinate and document change requests from the requirement to implementation \u2022 Work with the Client Reporting department to analyze and develop new client reports \u2022 Conduct system testing and coordinate end-user testing and plan the rollout Your skills and experience \u2022 Experience working with SQL, XML, JSON, complex data/technical architecture. \u2022 Experience in using programming languages like Python, VBA, .Net, C# \u2022 Advanced knowledge of MS applications (Excel, Word, PowerPoint and Access, Visio) \u2022 Experience in data analysis and knowledge in Asset Management business \u2022 Good understanding of SDLC and Agile methodologies \u2022 Good understanding of trading, portfolio management, assets and asset classes (Fixed Income and Equities) \u2022 Demonstrated experience with typical Business Analyst deliverables: business requirements, functional specifications, system/workflow diagrams, documentation and execution of functional test plans. \u2022 Excellent communication skills; fluent English (written and verbal) How we\u2019ll support you \u2022 Training and development to help you excel in your career \u2022 Coaching and support from experts in your team \u2022 A culture of continuous learning to aid progression \u2022 A range of flexible benefits that you can tailor to suit your needs About us and our teams Please visit our company website for further information: https://www.db.com/company/company.html We at DWS are committed to creating a diverse and inclusive workplace, one that embraces dialogue and diverse views, and treats everyone fairly to drive a high-performance culture. The value we create for our clients and investors is based on our ability to bring together various perspectives from all over the world and from different backgrounds. It is our experience that teams perform better and deliver improved outcomes when they are able to incorporate a wide range of perspectives. We call this #ConnectingTheDots.",
       "tags": [
-        "3 Days Ago",
+        "4 Days Ago",
         "Saved",
         "Fintech \u2022 Financial Services",
         "Top Skills:",
@@ -31,7 +90,7 @@
         "JSON",
         "Microsoft Access"
       ],
-      "published_at": "3 Days Ago",
+      "published_at": "4 Days Ago",
       "remote": false,
       "metadata": {},
       "fingerprint": "c4a6489831de56156804254f6b51075ea18c507d"
@@ -214,32 +273,19 @@
     ],
     "job": {
       "source": "linkedin",
-      "source_id": "4495282761",
-      "title": ".NET Developer",
-      "company": "Aadvik tech services",
-      "location": "Jaipur, Rajasthan, India",
-      "url": "https://in.linkedin.com/jobs/view/net-developer-at-aadvik-tech-services-4495282761",
-      "description": ".NET Developer .NET Developer Aadvik tech services Jaipur, Rajasthan, India 1 week ago",
+      "source_id": "4473621570",
+      "title": "Lead II - Software Engineering (.Net Developer)",
+      "company": "UST",
+      "location": "Trivandrum, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
+      "description": "Lead II - Software Engineering (.Net Developer) Lead II - Software Engineering (.Net Developer) UST Trivandrum, Kerala, India Actively Hiring 15 hours ago",
       "tags": [
         ".net"
       ],
-      "published_at": "2026-11-26",
+      "published_at": "2026-12-07",
       "remote": false,
       "metadata": {},
-      "fingerprint": "d5726a741b34b1be3adc2f82c3586a47680fbfc0"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target .NET Developer at Aadvik tech services by foregrounding .Net and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        ".Net"
-      ],
-      "missing_resume_keywords": [
-        ".Net"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
+      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
     }
   },
   {
@@ -285,41 +331,12 @@
     ],
     "job": {
       "source": "linkedin",
-      "source_id": "4473621570",
-      "title": "Lead II - Software Engineering (.Net Developer)",
-      "company": "UST",
-      "location": "Trivandrum, Kerala, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
-      "description": "Lead II - Software Engineering (.Net Developer) Lead II - Software Engineering (.Net Developer) UST Trivandrum, Kerala, India Actively Hiring 2 weeks ago",
-      "tags": [
-        ".net"
-      ],
-      "published_at": "2026-11-16",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
-    }
-  },
-  {
-    "score": 54,
-    "reasons": [
-      "Matched skills: .Net",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: .Net",
-      "Preferred location: India",
-      "Experience requirement not strict"
-    ],
-    "matched_skills": [
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
       "source_id": "4489742291",
       "title": "Sr .NET Developer - Wissen",
       "company": "Wissen Technology",
       "location": "Pune Division, Maharashtra, India",
       "url": "https://in.linkedin.com/jobs/view/sr-net-developer-wissen-at-wissen-technology-4489742291",
-      "description": "Sr .NET Developer - Wissen Sr .NET Developer - Wissen Wissen Technology Pune Division, Maharashtra, India Actively Hiring 2 weeks ago",
+      "description": "Sr .NET Developer - Wissen Sr .NET Developer - Wissen Wissen Technology Pune Division, Maharashtra, India Actively Hiring 3 weeks ago",
       "tags": [
         ".net"
       ],
@@ -348,7 +365,7 @@
       "company": "SE Mentor Solutions",
       "location": "Kochi, Kerala, India",
       "url": "https://in.linkedin.com/jobs/view/net-developer-sj-iq-at-se-mentor-solutions-4489602477",
-      "description": ".NET Developer (SJ-IQ) .NET Developer (SJ-IQ) SE Mentor Solutions Kochi, Kerala, India Actively Hiring 3 weeks ago",
+      "description": ".NET Developer (SJ-IQ) .NET Developer (SJ-IQ) SE Mentor Solutions Kochi, Kerala, India Actively Hiring 4 weeks ago",
       "tags": [
         ".net"
       ],
@@ -464,7 +481,7 @@
       "company": "Aspire Software",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://in.linkedin.com/jobs/view/senior-net-c%23-developer-at-aspire-software-4295671740",
-      "description": "Senior .NET/C# Developer Senior .NET/C# Developer Aspire Software Bengaluru, Karnataka, India Actively Hiring 14 hours ago",
+      "description": "Senior .NET/C# Developer Senior .NET/C# Developer Aspire Software Bengaluru, Karnataka, India Actively Hiring 1 day ago",
       "tags": [
         ".net",
         "c#"
@@ -503,36 +520,6 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "135dccd8a1b0b639fbf5d97d6cb9cd8743d86b4a"
-    }
-  },
-  {
-    "score": 50,
-    "reasons": [
-      "Matched skills: C#, .Net",
-      "Search keyword hit: C#",
-      "Preferred location: Mumbai",
-      "Experience requirement not strict"
-    ],
-    "matched_skills": [
-      "C#",
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4469473112",
-      "title": "Senior Software Engineer- .Net C# Restful API backend Dev",
-      "company": "NEC Software Solutions",
-      "location": "Mumbai Metropolitan Region",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-net-c%23-restful-api-backend-dev-at-nec-software-solutions-4469473112",
-      "description": "Senior Software Engineer- .Net C# Restful API backend Dev Senior Software Engineer- .Net C# Restful API backend Dev NEC Software Solutions Mumbai Metropolitan Region 2 months ago",
-      "tags": [
-        ".net",
-        "c#"
-      ],
-      "published_at": "2026-09-23",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "7a0707609683d5e460a1e871e466e01284d9ace2"
     }
   }
 ]
