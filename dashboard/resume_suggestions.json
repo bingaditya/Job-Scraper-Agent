@@ -28,34 +28,6 @@
     }
   },
   {
-    "job_id": "c4a6489831de56156804254f6b51075ea18c507d",
-    "title": "Full Stack Engineer (.NET/SQL/Oracle) - Associate",
-    "company": "Deutsche Bank",
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target Full Stack Engineer (.NET/SQL/Oracle) - Associate at Deutsche Bank by foregrounding Python, SQL, C#, .Net, Html and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "Python",
-        "SQL",
-        "C#",
-        ".Net",
-        "Html"
-      ],
-      "missing_resume_keywords": [
-        "Python",
-        "SQL",
-        "C#",
-        ".Net",
-        "Html"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect Python to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
     "job_id": "6781d61ef73107d381e30c9535bf76e979013c3f",
     "title": ".Net Developer \u2013C#",
     "company": "LatentBridge",
@@ -107,6 +79,24 @@
     "resume_suggestion": {
       "mode": "rules",
       "summary": "Target Senior .Net Developer at ARS Traffic & Transport Technology (India) by foregrounding .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "job_id": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c",
+    "title": "Lead II - Software Engineering (.Net Developer)",
+    "company": "UST",
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target Lead II - Software Engineering (.Net Developer) at UST by foregrounding .Net and mirroring the role language without adding new claims.",
       "keywords_to_emphasize": [
         ".Net"
       ],
