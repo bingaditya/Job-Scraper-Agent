@@ -1,1 +1,493 @@
-[]
+[
+  {
+    "score": 100,
+    "reasons": [
+      "Matched skills: SQL, C#, .Net, Html, CSS",
+      "Search keyword hit: SQL",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      "SQL",
+      "C#",
+      ".Net",
+      "Html",
+      "CSS",
+      "JavaScript"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4450710892",
+      "title": "Dotnet Developer\nJaipur",
+      "company": "VertexPlus",
+      "location": "Jaipur, Rajasthan, India",
+      "url": "https://in.linkedin.com/jobs/view/dotnet-developer%0Ajaipur-at-vertexplus-4450710892",
+      "description": "Description Hello, Greetings of the day..!! Currently we are hiring for dotnet developer, Below are the details. Role: Dotnet Developer Experience: 1+ Year Key Responsibilities Develop, test, and maintain applications using .NET / .NET Core / ASP.NET MVC / Web API Write clean, scalable, and efficient code following best practices Participate in requirement analysis and design discussions Debug, troubleshoot, and resolve application issues Collaborate with front-end developers, QA teams, and other stakeholders Work with databases to design and optimize queries Maintain documentation for code, processes, and workflows Ensure application performance, quality, and responsiveness Required Skills Strong knowledge of C# and .NET Framework / .NET Core Experience with ASP.NET MVC, Web API, or .NET Core APIs Basic understanding of HTML, CSS, JavaScript Hands-on experience with SQL Server / MySQL Knowledge of Entity Framework / LINQ Familiarity with RESTful APIs Understanding of OOP concepts and design patterns Basic knowledge of Git or version control systems",
+      "tags": [
+        "sql",
+        ".net",
+        "c#",
+        "javascript"
+      ],
+      "published_at": "2026-08-07",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "bae448b8cef31d6e0a23958a39611bcfa1d5a0c7"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target Dotnet Developer\nJaipur at VertexPlus by foregrounding SQL, C#, .Net, Html, CSS and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "SQL",
+        "C#",
+        ".Net",
+        "Html",
+        "CSS"
+      ],
+      "missing_resume_keywords": [
+        "SQL",
+        "C#",
+        ".Net",
+        "Html",
+        "CSS"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 74,
+    "reasons": [
+      "Matched skills: C#, .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: C#",
+      "Preferred location: India",
+      "Experience fit around 2+ years"
+    ],
+    "matched_skills": [
+      "C#",
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "3884567313",
+      "title": ".Net Developer \u2013C#",
+      "company": "LatentBridge",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-%E2%80%93c%23-at-latentbridge-3884567313",
+      "description": ".Net Developer \u2013C# .Net Developer \u2013C# LatentBridge Pune Division, Maharashtra, India 2 years ago",
+      "tags": [
+        ".net",
+        "c#"
+      ],
+      "published_at": "2024-04-04",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "6781d61ef73107d381e30c9535bf76e979013c3f"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target .Net Developer \u2013C# at LatentBridge by foregrounding C#, .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "C#",
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        "C#",
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 70,
+    "reasons": [
+      "Matched skills: Python, SQL, C#, .Net",
+      "Search keyword hit: Python",
+      "Experience fit around 5+ years"
+    ],
+    "matched_skills": [
+      "Python",
+      "SQL",
+      "C#",
+      ".Net"
+    ],
+    "job": {
+      "source": "builtin",
+      "source_id": "job-card-13042652",
+      "title": ".NET Application Developer (Remote)",
+      "company": "American Auto Auction Group, LLC",
+      "location": "",
+      "url": "https://builtin.com/job/net-application-developer-remote/13042652",
+      "description": "Description Job Summary for .NET Application Developer America\u2019s Auto Auction Group is a leading international vehicle auction and remarketing company. Based in Carmel, Indiana, AAA is one of the nation\u2019s fastest-growing auto auction groups. Our daily mission is simple: deliver the highest quality service and operational excellence for our dealers and institutional customers. We are seeking a Mid-Level .NET Application Developer to join our Software Development team. This role will focus on maintaining, enhancing, and developing internal and customer-facing applications built on the Microsoft technology stack. The ideal candidate will bring strong technical skills, a collaborative mindset, and a desire to deliver clean, efficient, and scalable solutions that support critical business operations. Rewards for .NET Application Developer: $80,000.00 - $90,000.00 based on experience Full benefits package & paid time off Matching 401(k) Fully remote Leading & growing internal auction company Career growth potential Responsibilities of .NET Application Developer: Design, develop, and maintain .NET applications that support internal business systems and external customer services. Collaborate with team members, analysts, and business stakeholders to understand requirements and deliver high-quality software. Write clean, efficient, and well-documented C# / .NET code. Participate in code reviews and contribute to improving team development practices. Troubleshoot, debug, and resolve application and system-level issues. Contribute to the design and implementation of new solutions and integrations. Work effectively both independently and as part of a cross-functional development team. Requirements Requirements for .NET Application Developer: 3\u20135 years of professional experience developing with C# / .NET Framework or .NET Core. Currently based in the United States and legally authorized to work in the U.S. without current or future sponsorship. Proficiency with SQL Server, including queries, stored procedures, and schema design. Basic understanding of object-oriented design principles and software architecture fundamentals. Excellent analytical and troubleshooting skills with attention to detail. Effective written and verbal communication skills and the ability to work collaboratively. Preferred Experience for .NET Application Developer: Experience with Jira, GitHub, and Agile development workflows. Exposure to Windows Server environments and IIS application hosting. Familiarity with REST APIs, JSON, or web service integration. Familiarity with Python scripting or integration. Familiarity with C++. America\u2019s is an Equal Employment Opportunity employer.",
+      "tags": [
+        "11 Hours Ago",
+        "Saved",
+        "Automotive \u2022 Professional Services \u2022 Transportation",
+        "Top Skills:",
+        ".Net Core",
+        ".Net Framework",
+        "Agile",
+        "C#"
+      ],
+      "published_at": "11 Hours Ago",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "297eb25fd3429c5eee2e9313ae91cedd73dd97b7"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target .NET Application Developer (Remote) at American Auto Auction Group, LLC by foregrounding Python, SQL, C#, .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "Python",
+        "SQL",
+        "C#",
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        "Python",
+        "SQL",
+        "C#",
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect Python to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 64,
+    "reasons": [
+      "Matched skills: SQL, C#, .Net",
+      "Search keyword hit: SQL",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      "SQL",
+      "C#",
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4405007228",
+      "title": "Software Engineer/Senior Software Engineer [ASP.NET/C#/SQL Server]",
+      "company": "Citrus Informatics (India) Pvt Ltd",
+      "location": "Kochi, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-senior-software-engineer-asp-net-c%23-sql-server-at-citrus-informatics-india-pvt-ltd-4405007228",
+      "description": "Software Engineer/Senior Software Engineer [ASP.NET/C#/SQL Server] Software Engineer/Senior Software Engineer [ASP.NET/C#/SQL Server] Citrus Informatics (India) Pvt Ltd Kochi, Kerala, India 7 months ago",
+      "tags": [
+        "sql",
+        ".net",
+        "c#"
+      ],
+      "published_at": "2026-04-23",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "06634cdcd3017295be00e978e1fb3c39f861c60b"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target Software Engineer/Senior Software Engineer [ASP.NET/C#/SQL Server] at Citrus Informatics (India) Pvt Ltd by foregrounding SQL, C#, .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "SQL",
+        "C#",
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        "SQL",
+        "C#",
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 58,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience fit around 2+ years"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "3882088531",
+      "title": "Senior .Net Developer",
+      "company": "ARS Traffic & Transport Technology (India)",
+      "location": "Trivandrum, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-net-developer-at-ars-traffic-transport-technology-india-3882088531",
+      "description": "Senior .Net Developer Senior .Net Developer ARS Traffic & Transport Technology (India) Trivandrum, Kerala, India 2 years ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2024-04-03",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "f13123ef4b0307ae00083df6463ac78f65781e40"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target Senior .Net Developer at ARS Traffic & Transport Technology (India) by foregrounding .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4473621570",
+      "title": "Lead II - Software Engineering (.Net Developer)",
+      "company": "UST",
+      "location": "Trivandrum, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
+      "description": "Lead II - Software Engineering (.Net Developer) Lead II - Software Engineering (.Net Developer) UST Trivandrum, Kerala, India Actively Hiring 2 days ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-12-07",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4495502924",
+      "title": ".Net Developer",
+      "company": "BNP Paribas",
+      "location": "Tamil Nadu, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-at-bnp-paribas-4495502924",
+      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India Actively Hiring 1 week ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-11-26",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "36b77a2ded6fbd30fb5147b0899ac94fe1794442"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4489742291",
+      "title": "Sr .NET Developer - Wissen",
+      "company": "Wissen Technology",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/sr-net-developer-wissen-at-wissen-technology-4489742291",
+      "description": "Sr .NET Developer - Wissen Sr .NET Developer - Wissen Wissen Technology Pune Division, Maharashtra, India Actively Hiring 3 weeks ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-11-16",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "62ac355539bdeed9d9b34e7911b40e7554bd8b7c"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4489602477",
+      "title": ".NET Developer (SJ-IQ)",
+      "company": "SE Mentor Solutions",
+      "location": "Kochi, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-sj-iq-at-se-mentor-solutions-4489602477",
+      "description": ".NET Developer (SJ-IQ) .NET Developer (SJ-IQ) SE Mentor Solutions Kochi, Kerala, India Actively Hiring 4 weeks ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-11-10",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "db22f23f51470a53230e976a60185a2235cc05ec"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4469801441",
+      "title": ".Net Developer",
+      "company": "AutomateBuddy Technologies Private Limited",
+      "location": "Navi Mumbai, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-at-automatebuddy-technologies-private-limited-4469801441",
+      "description": ".Net Developer .Net Developer AutomateBuddy Technologies Private Limited Navi Mumbai, Maharashtra, India 2 months ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-09-20",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "665fd4832df0657b3d8dd97ce567c40696de2b08"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: Mumbai",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4306127282",
+      "title": ".NET Developer",
+      "company": "Zeus Learning",
+      "location": "Mumbai Metropolitan Region",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-at-zeus-learning-4306127282",
+      "description": ".NET Developer .NET Developer Zeus Learning Mumbai Metropolitan Region Actively Hiring 1 year ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2025-09-30",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "0284245282fb71ec8bc71f34335c303a9055f373"
+    }
+  },
+  {
+    "score": 50,
+    "reasons": [
+      "Matched skills: C#, .Net",
+      "Search keyword hit: C#",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      "C#",
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4295671740",
+      "title": "Senior .NET/C# Developer",
+      "company": "Aspire Software",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-net-c%23-developer-at-aspire-software-4295671740",
+      "description": "Senior .NET/C# Developer Senior .NET/C# Developer Aspire Software Bengaluru, Karnataka, India Actively Hiring 3 days ago",
+      "tags": [
+        ".net",
+        "c#"
+      ],
+      "published_at": "2026-12-06",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "f9767c3aee32174788c8cffbde7202a476e9579b"
+    }
+  },
+  {
+    "score": 50,
+    "reasons": [
+      "Matched skills: C#, .Net",
+      "Search keyword hit: C#",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      "C#",
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4474285326",
+      "title": "Senior Software Engineer \u2013 .NET / C#",
+      "company": "Leadrat Real Estate CRM - Dubai | India",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-net-c%23-at-leadrat-real-estate-crm-dubai-india-4474285326",
+      "description": "Senior Software Engineer \u2013 .NET / C# Senior Software Engineer \u2013 .NET / C# Leadrat Real Estate CRM - Dubai | India Bengaluru, Karnataka, India Be an early applicant 2 months ago",
+      "tags": [
+        ".net",
+        "c#"
+      ],
+      "published_at": "2026-10-05",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "135dccd8a1b0b639fbf5d97d6cb9cd8743d86b4a"
+    }
+  }
+]
