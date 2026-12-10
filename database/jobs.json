@@ -106,60 +106,58 @@
     }
   },
   {
-    "score": 70,
+    "score": 68,
     "reasons": [
-      "Matched skills: Python, SQL, C#, .Net",
-      "Search keyword hit: Python",
-      "Experience fit around 5+ years"
+      "Matched skills: SQL, C#, .Net, JavaScript",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: SQL",
+      "Preferred location: India",
+      "Role asks for 9+ years"
     ],
     "matched_skills": [
-      "Python",
       "SQL",
       "C#",
-      ".Net"
+      ".Net",
+      "JavaScript"
     ],
     "job": {
-      "source": "builtin",
-      "source_id": "job-card-13042652",
-      "title": ".NET Application Developer (Remote)",
-      "company": "American Auto Auction Group, LLC",
-      "location": "",
-      "url": "https://builtin.com/job/net-application-developer-remote/13042652",
-      "description": "Description Job Summary for .NET Application Developer America\u2019s Auto Auction Group is a leading international vehicle auction and remarketing company. Based in Carmel, Indiana, AAA is one of the nation\u2019s fastest-growing auto auction groups. Our daily mission is simple: deliver the highest quality service and operational excellence for our dealers and institutional customers. We are seeking a Mid-Level .NET Application Developer to join our Software Development team. This role will focus on maintaining, enhancing, and developing internal and customer-facing applications built on the Microsoft technology stack. The ideal candidate will bring strong technical skills, a collaborative mindset, and a desire to deliver clean, efficient, and scalable solutions that support critical business operations. Rewards for .NET Application Developer: $80,000.00 - $90,000.00 based on experience Full benefits package & paid time off Matching 401(k) Fully remote Leading & growing internal auction company Career growth potential Responsibilities of .NET Application Developer: Design, develop, and maintain .NET applications that support internal business systems and external customer services. Collaborate with team members, analysts, and business stakeholders to understand requirements and deliver high-quality software. Write clean, efficient, and well-documented C# / .NET code. Participate in code reviews and contribute to improving team development practices. Troubleshoot, debug, and resolve application and system-level issues. Contribute to the design and implementation of new solutions and integrations. Work effectively both independently and as part of a cross-functional development team. Requirements Requirements for .NET Application Developer: 3\u20135 years of professional experience developing with C# / .NET Framework or .NET Core. Currently based in the United States and legally authorized to work in the U.S. without current or future sponsorship. Proficiency with SQL Server, including queries, stored procedures, and schema design. Basic understanding of object-oriented design principles and software architecture fundamentals. Excellent analytical and troubleshooting skills with attention to detail. Effective written and verbal communication skills and the ability to work collaboratively. Preferred Experience for .NET Application Developer: Experience with Jira, GitHub, and Agile development workflows. Exposure to Windows Server environments and IIS application hosting. Familiarity with REST APIs, JSON, or web service integration. Familiarity with Python scripting or integration. Familiarity with C++. America\u2019s is an Equal Employment Opportunity employer.",
+      "source": "linkedin",
+      "source_id": "4473621570",
+      "title": "Lead II - Software Engineering (.Net Developer)",
+      "company": "UST",
+      "location": "Trivandrum, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
+      "description": "Role Description Experience: 7 to 9 years . We are looking for a highly motivated and experienced Senior .NET Developer with expertise in ASP.NET using C#. This role is ideal for a seasoned backend engineer who is passionate about expanding their skillset and transitioning into a Full Stack Developer role. You will be instrumental in building robust backend systems while actively learning and contributing to our modern front-end frameworks, specifically React. Strong emphasis on ASP.NET (Web Forms, MVC, or Core) and C#. - Proficiency in database design and development, including SQL Server (or other relational databases like PostgreSQL, MySQL), T-SQL, stored procedures, and query optimization. - Solid understanding of Object-Oriented Programming (OOP) principles, design patterns, and clean architecture. - Experience with RESTful API design and development. - Familiarity with version control systems, particularly Git. - Understanding of software testing principles (unit, integration, end-to-end testing). - A strong eagerness and proven capacity to learn and adapt to new technologies, specifically modern JavaScript frameworks like React. Experience in the financial domain or understanding of investment banking workflows. Excellent problem-solving, analytical, and debugging skills. Skills NET, C#, Microsoft SQL Server, REST, React, Git, Unit Testing",
       "tags": [
-        "11 Hours Ago",
-        "Saved",
-        "Automotive \u2022 Professional Services \u2022 Transportation",
-        "Top Skills:",
-        ".Net Core",
-        ".Net Framework",
-        "Agile",
-        "C#"
+        "sql",
+        ".net",
+        "c#",
+        "javascript"
       ],
-      "published_at": "11 Hours Ago",
+      "published_at": "2026-12-07",
       "remote": false,
       "metadata": {},
-      "fingerprint": "297eb25fd3429c5eee2e9313ae91cedd73dd97b7"
+      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
     },
     "resume_suggestion": {
       "mode": "rules",
-      "summary": "Target .NET Application Developer (Remote) at American Auto Auction Group, LLC by foregrounding Python, SQL, C#, .Net and mirroring the role language without adding new claims.",
+      "summary": "Target Lead II - Software Engineering (.Net Developer) at UST by foregrounding SQL, C#, .Net, JavaScript and mirroring the role language without adding new claims.",
       "keywords_to_emphasize": [
-        "Python",
         "SQL",
         "C#",
-        ".Net"
+        ".Net",
+        "JavaScript"
       ],
       "missing_resume_keywords": [
-        "Python",
         "SQL",
         "C#",
-        ".Net"
+        ".Net",
+        "JavaScript"
       ],
       "bullet_suggestions": [
-        "Rewrite one impact bullet to connect Python to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
         "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
       ]
     }
   },
@@ -270,35 +268,6 @@
     ],
     "job": {
       "source": "linkedin",
-      "source_id": "4473621570",
-      "title": "Lead II - Software Engineering (.Net Developer)",
-      "company": "UST",
-      "location": "Trivandrum, Kerala, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
-      "description": "Lead II - Software Engineering (.Net Developer) Lead II - Software Engineering (.Net Developer) UST Trivandrum, Kerala, India Actively Hiring 2 days ago",
-      "tags": [
-        ".net"
-      ],
-      "published_at": "2026-12-07",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
-    }
-  },
-  {
-    "score": 54,
-    "reasons": [
-      "Matched skills: .Net",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: .Net",
-      "Preferred location: India",
-      "Experience requirement not strict"
-    ],
-    "matched_skills": [
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
       "source_id": "4495502924",
       "title": ".Net Developer",
       "company": "BNP Paribas",
@@ -362,7 +331,7 @@
       "company": "SE Mentor Solutions",
       "location": "Kochi, Kerala, India",
       "url": "https://in.linkedin.com/jobs/view/net-developer-sj-iq-at-se-mentor-solutions-4489602477",
-      "description": ".NET Developer (SJ-IQ) .NET Developer (SJ-IQ) SE Mentor Solutions Kochi, Kerala, India Actively Hiring 4 weeks ago",
+      "description": ".NET Developer (SJ-IQ) .NET Developer (SJ-IQ) SE Mentor Solutions Kochi, Kerala, India Actively Hiring 1 month ago",
       "tags": [
         ".net"
       ],
@@ -488,6 +457,40 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "135dccd8a1b0b639fbf5d97d6cb9cd8743d86b4a"
+    }
+  },
+  {
+    "score": 48,
+    "reasons": [
+      "Matched skills: Azure, SQL, C#, .Net",
+      "Search keyword hit: Azure",
+      "Preferred location: India",
+      "Role asks for 10+ years"
+    ],
+    "matched_skills": [
+      "Azure",
+      "SQL",
+      "C#",
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4415791714",
+      "title": "Senior Software Engineer .NET",
+      "company": "Fingent",
+      "location": "Kochi, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-net-at-fingent-4415791714",
+      "description": "At Fingent, we believe that technology can make a meaningful difference to the lives around us. The lives of those who use it, the lives of those who build it and to society at large. We create and provide software which is beautiful, usable and compelling, to solve complex business challenges. We nurture smart people who bring out the best in themselves, their peers, and their clients. Skill Set Preferred Build new Web-based systems with .NET Core, C#.NET, Web API. SQL ASP.NET. Must have strong experience in OOPS concepts, Entity Framework, LINQ, Third party API Integration. Good to have exposure to Cloud computing, MS Azure, SQL Azure. Strong knowledge of software implementation best practices. Strong experience designing and working with scalable architectures. The ability to quickly learn new concepts and software is necessary. Roles & Responsibilities Produce well-organized, optimized, and documented source code. Should be well versed in development platforms and best practices. Provide ongoing maintenance, support, and enhancements in existing systems and platforms. Attend client calls to know customer needs and feedback on items delivered. Collaborate cross-functionally with business users, project managers, and other engineers to deliver elegant solutions to customers. Provide recommendations for continuous improvement. Work alongside other engineers on the team to elevate technology and consistently apply best practices. Attention to detail is essential and all tasks must be carried out to the highest standard. Candidates who can join immediately or within a short notice period are preferred. More Information Experience 8 - 10 years",
+      "tags": [
+        "azure",
+        "sql",
+        ".net",
+        "c#"
+      ],
+      "published_at": "2026-05-19",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "a73d1e74f2b9fdf5793cd9a5c33f83b15408d724"
     }
   }
 ]
