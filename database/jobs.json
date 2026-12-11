@@ -1,64 +1,5 @@
 [
   {
-    "score": 100,
-    "reasons": [
-      "Matched skills: SQL, C#, .Net, Html, CSS",
-      "Search keyword hit: SQL",
-      "Preferred location: India",
-      "Experience requirement not strict"
-    ],
-    "matched_skills": [
-      "SQL",
-      "C#",
-      ".Net",
-      "Html",
-      "CSS",
-      "JavaScript"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4450710892",
-      "title": "Dotnet Developer\nJaipur",
-      "company": "VertexPlus",
-      "location": "Jaipur, Rajasthan, India",
-      "url": "https://in.linkedin.com/jobs/view/dotnet-developer%0Ajaipur-at-vertexplus-4450710892",
-      "description": "Description Hello, Greetings of the day..!! Currently we are hiring for dotnet developer, Below are the details. Role: Dotnet Developer Experience: 1+ Year Key Responsibilities Develop, test, and maintain applications using .NET / .NET Core / ASP.NET MVC / Web API Write clean, scalable, and efficient code following best practices Participate in requirement analysis and design discussions Debug, troubleshoot, and resolve application issues Collaborate with front-end developers, QA teams, and other stakeholders Work with databases to design and optimize queries Maintain documentation for code, processes, and workflows Ensure application performance, quality, and responsiveness Required Skills Strong knowledge of C# and .NET Framework / .NET Core Experience with ASP.NET MVC, Web API, or .NET Core APIs Basic understanding of HTML, CSS, JavaScript Hands-on experience with SQL Server / MySQL Knowledge of Entity Framework / LINQ Familiarity with RESTful APIs Understanding of OOP concepts and design patterns Basic knowledge of Git or version control systems",
-      "tags": [
-        "sql",
-        ".net",
-        "c#",
-        "javascript"
-      ],
-      "published_at": "2026-08-07",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "bae448b8cef31d6e0a23958a39611bcfa1d5a0c7"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target Dotnet Developer\nJaipur at VertexPlus by foregrounding SQL, C#, .Net, Html, CSS and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "SQL",
-        "C#",
-        ".Net",
-        "Html",
-        "CSS"
-      ],
-      "missing_resume_keywords": [
-        "SQL",
-        "C#",
-        ".Net",
-        "Html",
-        "CSS"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
     "score": 74,
     "reasons": [
       "Matched skills: C#, .Net",
@@ -100,62 +41,6 @@
         ".Net"
       ],
       "bullet_suggestions": [
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
-    "score": 68,
-    "reasons": [
-      "Matched skills: SQL, C#, .Net, JavaScript",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: SQL",
-      "Preferred location: India",
-      "Role asks for 9+ years"
-    ],
-    "matched_skills": [
-      "SQL",
-      "C#",
-      ".Net",
-      "JavaScript"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4473621570",
-      "title": "Lead II - Software Engineering (.Net Developer)",
-      "company": "UST",
-      "location": "Trivandrum, Kerala, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
-      "description": "Role Description Experience: 7 to 9 years . We are looking for a highly motivated and experienced Senior .NET Developer with expertise in ASP.NET using C#. This role is ideal for a seasoned backend engineer who is passionate about expanding their skillset and transitioning into a Full Stack Developer role. You will be instrumental in building robust backend systems while actively learning and contributing to our modern front-end frameworks, specifically React. Strong emphasis on ASP.NET (Web Forms, MVC, or Core) and C#. - Proficiency in database design and development, including SQL Server (or other relational databases like PostgreSQL, MySQL), T-SQL, stored procedures, and query optimization. - Solid understanding of Object-Oriented Programming (OOP) principles, design patterns, and clean architecture. - Experience with RESTful API design and development. - Familiarity with version control systems, particularly Git. - Understanding of software testing principles (unit, integration, end-to-end testing). - A strong eagerness and proven capacity to learn and adapt to new technologies, specifically modern JavaScript frameworks like React. Experience in the financial domain or understanding of investment banking workflows. Excellent problem-solving, analytical, and debugging skills. Skills NET, C#, Microsoft SQL Server, REST, React, Git, Unit Testing",
-      "tags": [
-        "sql",
-        ".net",
-        "c#",
-        "javascript"
-      ],
-      "published_at": "2026-12-07",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target Lead II - Software Engineering (.Net Developer) at UST by foregrounding SQL, C#, .Net, JavaScript and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "SQL",
-        "C#",
-        ".Net",
-        "JavaScript"
-      ],
-      "missing_resume_keywords": [
-        "SQL",
-        "C#",
-        ".Net",
-        "JavaScript"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
         "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
         "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
       ]
@@ -257,6 +142,197 @@
   {
     "score": 54,
     "reasons": [
+      "Matched skills: Python, SQL",
+      "Search keyword hit: Python",
+      "Preferred location: Bengaluru",
+      "Experience fit around 3+ years"
+    ],
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ],
+    "job": {
+      "source": "remoteok",
+      "source_id": "1138829",
+      "title": "Technical Support Engineer Contract",
+      "company": "CertifyOS",
+      "location": "Bengaluru",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+      "description": "About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. We\u00e2\u0080\u0099re solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healthcare organizations maintain accurate, compliant, and reliable provider networks at scale. Our vision is simple: One API. One provider ID. Frictionless provider data. We\u00e2\u0080\u0099re backed by leading investors and built by a team with deep experience in provider data systems. At CertifyOS, we value authenticity, accountability, collaboration, results, and openness to feedback. We\u00e2\u0080\u0099re building a high-ownership team focused on solving real infrastructure problems that impact millions of patients. About the role This is a 12 month contract role. Technical Support is the team that handles everything our operations team can't solve with a process: platform bugs, data that looks wrong, failed file loads, API and integration issues, and access problems on the client and provider portals. When something needs Engineering, we bring it to them already diagnosed. We are a small team with a clear direction. An AI triage agent and new automations are taking over the routine work, so the people on this team spend their time on judgment: investigating, fixing and preventing. You will help shape that, by telling the Automation team which patterns to automate next and testing what they build. What you will do Investigate and resolve Own technical tickets from first look to confirmed fix: data discrepancies, platform errors, file and API integration failures, portal access and configuration requests. Reproduce issues, query the data, read logs and API responses, and isolate the root cause before you escalate. Fix what's in your reach directly, such as configuration, data corrections and bulk updates, following our change and audit rules. Keep clients and internal teams updated in clear, plain writing, and meet the response and resolution times we commit to. Work with Engineering and Product Escalate only what needs a code change, with steps to reproduce, impact, affected records and evidence attached. Track escalations to closure, verify the fix in production, and tell the people affected. Join incident response when something breaks for many users at once, and write up what happened. Prevent the next ticket Spot repeat problems in the queue and turn them into fixes, product requests, runbooks or automations. Give the Automation team requirements for the triage agent and new automations, test them, and flag where they get it wrong. Write and maintain runbooks, known-issue notes and troubleshooting guides so the wider Support team can solve more on its own. What success looks like in your first 6 months Month 1: You know the platform's main workflows and data model, and you resolve common ticket types on your own. Month 3: You handle a full share of the queue within our response and resolution times, and Engineering rarely sends an escalation back to you for more detail. Month 6: You own at least one recurring problem end to end and have measurably cut the tickets it creates, through a fix, a runbook or an automation. What you will need 3+ years in technical support, support engineering or technical operations for a B2B SaaS product. Working SQL: you can write joins and aggregations to check whether data is right, without help. Hands-on API troubleshooting: reading REST requests and responses, JSON, status codes and auth errors, using tools such as Postman or curl. Experience debugging file-based integrations (CSV, SFTP, scheduled loads) and finding where a record went wrong. Comfort reading application logs and browser developer tools to narrow down a problem. A track record of escalations that engineers can act on straight away. Clear, concise written English for clients, providers and engineers alike. Experience in Jira Service Management or a similar ticketing tool, including queues, SLAs and workflows. Ownership: you follow a ticket through to the confirmed outcome, not just to the hand-off. Nice to have US healthcare data experience: provider data, NPI, credentialing, enrollment or primary source verification. Scripting in Python or similar to automate checks, bulk fixes or reports. Hands-on work with AI support tools, chatbots or workflow automation, such as writing prompts, testing outputs or defining routing rules. Experience in regulated or audit-heavy environments where every data change must be traceable. Incident response and written root-cause analysis with an engineering team. Benefits of Working at Certify At Certify, we\u00e2\u0080\u0099re building with intention and taking care of the people doing the work. Your well-being matters to us. We provide 100% coverage of health, dental, and vision insurance premiums for employees. Our US-based team benefits from unlimited PTO, with at least two weeks off each year to recharge.  In India, employees are supported with health insurance, statutory leave benefits, and additional wellness (menstrual) leave for women. We are an equal opportunity employer committed to building an inclusive environment where everyone feels valued and empowered to do their best work, and we welcome applicants from all backgrounds and experiences. If you require reasonable accommodations during the application process, please contact recruiting@certifyos.com. We are also committed to pay transparency and foster an open culture where compensation conversations are encouraged and respected. Please mention the word **ENCHANT** and tag RNjQuMjM2LjE1My4xNjM= when applying to show you read the job post completely (#RNjQuMjM2LjE1My4xNjM=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "tags": [
+        "customer support",
+        "jira",
+        "saas",
+        "sys admin",
+        "python",
+        "technical",
+        "dev",
+        "testing",
+        "api",
+        "exec",
+        "ops",
+        "medical",
+        "recruiter",
+        "engineer",
+        "digital nomad"
+      ],
+      "published_at": "2026-12-10T00:00:25+00:00",
+      "remote": true,
+      "metadata": {
+        "salary_min": 0,
+        "salary_max": 0
+      },
+      "fingerprint": "2c2b94040352f7917afc93b4b79685241448f8c6"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target Technical Support Engineer Contract at CertifyOS by foregrounding Python, SQL and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "Python",
+        "SQL"
+      ],
+      "missing_resume_keywords": [
+        "Python",
+        "SQL"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect Python to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4490613410",
+      "title": "Senior .NET Developer",
+      "company": "Flight Centre Travel Group",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-net-developer-at-flight-centre-travel-group-4490613410",
+      "description": "Senior .NET Developer Senior .NET Developer Flight Centre Travel Group Noida, Uttar Pradesh, India 2 days ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-12-08",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "ee03be8149d7ac02ab7939457d034058b37d5c34"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target Senior .NET Developer at Flight Centre Travel Group by foregrounding .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4473621570",
+      "title": "Lead II - Software Engineering (.Net Developer)",
+      "company": "UST",
+      "location": "Trivandrum, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
+      "description": "Lead II - Software Engineering (.Net Developer) Lead II - Software Engineering (.Net Developer) UST Trivandrum, Kerala, India Actively Hiring 3 days ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-12-07",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4495364498",
+      "title": ".Net Developer",
+      "company": "Wissen Technology",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-at-wissen-technology-4495364498",
+      "description": ".Net Developer .Net Developer Wissen Technology Pune Division, Maharashtra, India Actively Hiring 1 week ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-11-28",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "c62c23afe2877f9efd6c8ca056dab88d24cb30ad"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4495282761",
+      "title": ".NET Developer",
+      "company": "Aadvik tech services",
+      "location": "Jaipur, Rajasthan, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-at-aadvik-tech-services-4495282761",
+      "description": ".NET Developer .NET Developer Aadvik tech services Jaipur, Rajasthan, India 2 weeks ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-11-26",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "d5726a741b34b1be3adc2f82c3586a47680fbfc0"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
       "Matched skills: .Net",
       "Preferred title match: .net Developer",
       "Search keyword hit: .Net",
@@ -273,7 +349,7 @@
       "company": "BNP Paribas",
       "location": "Tamil Nadu, India",
       "url": "https://in.linkedin.com/jobs/view/net-developer-at-bnp-paribas-4495502924",
-      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India Actively Hiring 1 week ago",
+      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India Actively Hiring 2 weeks ago",
       "tags": [
         ".net"
       ],
@@ -418,7 +494,7 @@
       "company": "Aspire Software",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://in.linkedin.com/jobs/view/senior-net-c%23-developer-at-aspire-software-4295671740",
-      "description": "Senior .NET/C# Developer Senior .NET/C# Developer Aspire Software Bengaluru, Karnataka, India Actively Hiring 3 days ago",
+      "description": "Senior .NET/C# Developer Senior .NET/C# Developer Aspire Software Bengaluru, Karnataka, India Actively Hiring 4 days ago",
       "tags": [
         ".net",
         "c#"
@@ -448,7 +524,7 @@
       "company": "Leadrat Real Estate CRM - Dubai | India",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-net-c%23-at-leadrat-real-estate-crm-dubai-india-4474285326",
-      "description": "Senior Software Engineer \u2013 .NET / C# Senior Software Engineer \u2013 .NET / C# Leadrat Real Estate CRM - Dubai | India Bengaluru, Karnataka, India Be an early applicant 2 months ago",
+      "description": "Senior Software Engineer \u2013 .NET / C# Senior Software Engineer \u2013 .NET / C# Leadrat Real Estate CRM - Dubai | India Bengaluru, Karnataka, India Actively Hiring 2 months ago",
       "tags": [
         ".net",
         "c#"
