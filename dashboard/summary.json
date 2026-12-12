@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-11T08:57:52.473342+00:00",
+  "generated_at": "2026-12-12T05:19:51.482401+00:00",
   "candidate": "Candidate Name",
   "raw_jobs": 80,
   "deduplicated_jobs": 80,
-  "shortlisted_jobs": 16,
-  "new_jobs": 2,
+  "shortlisted_jobs": 15,
+  "new_jobs": 0,
   "notifications_sent": 0,
   "notification_error": null,
   "score_threshold": 45,
   "top_sources": [
     [
       "linkedin",
-      15
+      14
     ],
     [
       "remoteok",
