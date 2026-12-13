@@ -1,18 +1,14 @@
 {
-  "generated_at": "2026-12-12T21:43:15.208782+00:00",
+  "generated_at": "2026-12-13T12:02:47.723745+00:00",
   "candidate": "Candidate Name",
-  "raw_jobs": 80,
-  "deduplicated_jobs": 80,
-  "shortlisted_jobs": 14,
+  "raw_jobs": 60,
+  "deduplicated_jobs": 60,
+  "shortlisted_jobs": 1,
   "new_jobs": 0,
   "notifications_sent": 0,
   "notification_error": null,
   "score_threshold": 45,
   "top_sources": [
-    [
-      "linkedin",
-      13
-    ],
     [
       "remoteok",
       1
@@ -31,8 +27,8 @@
     },
     {
       "source": "linkedin",
-      "status": "ok",
-      "jobs_fetched": 20
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs/search/?keywords=.Net+Developer&location=India&start=0"
     },
     {
       "source": "builtin",
