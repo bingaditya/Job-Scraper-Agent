@@ -28,6 +28,34 @@
     }
   },
   {
+    "job_id": "b1b521429c1f3bdbb8ab0f7f5d62d6f0534bdd6b",
+    "title": "AI Software Engineer",
+    "company": "Ensono",
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target AI Software Engineer at Ensono by foregrounding Python, SQL, CSS, JavaScript, FastAPI and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "Python",
+        "SQL",
+        "CSS",
+        "JavaScript",
+        "FastAPI"
+      ],
+      "missing_resume_keywords": [
+        "Python",
+        "SQL",
+        "CSS",
+        "JavaScript",
+        "FastAPI"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect Python to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect CSS to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
     "job_id": "6781d61ef73107d381e30c9535bf76e979013c3f",
     "title": ".Net Developer \u2013C#",
     "company": "LatentBridge",
@@ -87,27 +115,6 @@
       ],
       "bullet_suggestions": [
         "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
-    "job_id": "2c2b94040352f7917afc93b4b79685241448f8c6",
-    "title": "Technical Support Engineer Contract",
-    "company": "CertifyOS",
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target Technical Support Engineer Contract at CertifyOS by foregrounding Python, SQL and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "Python",
-        "SQL"
-      ],
-      "missing_resume_keywords": [
-        "Python",
-        "SQL"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect Python to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
       ]
     }
   }

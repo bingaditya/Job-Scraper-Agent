@@ -59,6 +59,63 @@
     }
   },
   {
+    "score": 82,
+    "reasons": [
+      "Matched skills: Python, SQL, CSS, JavaScript, FastAPI",
+      "Search keyword hit: Python",
+      "Experience fit around 5+ years"
+    ],
+    "matched_skills": [
+      "Python",
+      "SQL",
+      "CSS",
+      "JavaScript",
+      "FastAPI"
+    ],
+    "job": {
+      "source": "remoteok",
+      "source_id": "1138911",
+      "title": "AI Software Engineer",
+      "company": "Ensono",
+      "location": "Europe",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+      "description": "At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cross-platform certifications, Ensono empowers our clients to keep up with continuous change and embrace innovation. \u00c2 Developing impactful solutions is something we do together at Ensono because Ideas Start Here. Great things happen when many voices are heard, and people are supported to run with their ideas. On our teams, you will be backed by leaders with a passion for our business. This is a place where your ideas can Do Great Things. \u00c2 We can Do Great Things because we have great Associates. The Ensono Core Values unify our diverse talents and are woven into how we do business. \u00c2 Adventure starts here. Here you will be a part of a team that encourages you to master your craft, ask tomorrow\u00e2\u0080\u0099s questions today, and chart your path. Our Associates focus on client impact with curiosity and a feeling of relentless commitment. \u00c2 About the role \u00c2 Join Ensono\u00e2\u0080\u0099s Delivery Efficiency and Improvements team and help make enterprise service delivery smarter, simpler and more effective. You will build practical AI-enabled applications and workflow automations that reduce manual effort, connect teams with trusted information and support better operational decisions. \u00c2 As an AI Software Engineer, you will design, build and maintain production-ready software spanning Python backend services, React/TypeScript user interfaces, enterprise data integrations and AI agents. You will combine strong engineering fundamentals with applied AI to deliver secure, reliable and maintainable solutions. \u00c2 This role offers a mix of backend engineering, full-stack development and agentic AI. The balance will vary by project. You will work with stakeholders across Poland, the UK, the US and India while following Polish working hours. \u00c2 Key Accountabilities \u00c2 Application & Backend Engineering \u00c2 Develop and maintain Python applications, FastAPI services, APIs and business logic supporting service delivery and client engagement. \u00c2 Build intuitive full-stack features with React, TypeScript/JavaScript and CSS, integrating user interfaces with APIs and databases. \u00c2 Create reusable, accessible components for operational dashboards, forms, reporting and workflow tools. \u00c2 Define clear API contracts, validation rules and secure, account-scoped application behaviour; coordinate integration and testing. \u00c2 Applied AI & Agentic Systems \u00c2 Build LLM-powered assistants and agents that securely retrieve enterprise information and carry out authorised business actions. \u00c2 Embed AI capabilities into operational workflows, including summaries, task extraction, reporting, feedback analysis and conversational insights. \u00c2 Develop reliable agent orchestration, asynchronous execution, conversation history, feedback mechanisms and usage monitoring. \u00c2 Data Engineering & Integration \u00c2 Write and optimise SQL queries and connect applications with Snowflake, PostgreSQL and enterprise data sources. \u00c2 Develop database schemas, migrations and data pipelines, including synchronisation and audit metadata. \u00c2 Maintain reliable data access and persistence; investigate data-quality, performance and integration issues. \u00c2 Business Workflow Automation \u00c2 Automate operational workflows such as task management, delegation, approvals, notifications, escalations and lifecycle updates. \u00c2 Build scheduled reporting and communication workflows with appropriate logging , retry handling and failure notifications. \u00c2 Translate business needs into clear technical requirements and practical AI-enabled solutions in partnership with stakeholders. \u00c2 Security, Reliability & Engineering Quality \u00c2 Apply secure access controls, request validation, audit trails and safe configuration practices across applications and integrations. \u00c2 Monitor and improve performance, reliability and AI usage costs; troubleshoot failures using logs, metrics and operational evidence. \u00c2 Write maintainable, tested code and reusable components; keep documentation and deployment guidance current. \u00c2 Contribute to code reviews, defect resolution, user acceptance testing and release coordination across teams. \u00c2 Use AI-assisted development tools responsibly to improve engineering productivity and quality. \u00c2 Experience & Qualifications \u00c2 5+ years of hands-on Python development experience, with practical experience delivering and maintaining enterprise applications. \u00c2 Strong SQL proficiency and practical experience with relational databases, data integration and schema migrations; ability to work with Snowflake and PostgreSQL. \u00c2 Experience with FastAPI , API development, asynchronous processing and application-service integration. \u00c2 Working experience with React and TypeScript/JavaScript, including API integration, reusable components and accessible business interfaces. \u00c2 Practical understanding of LLM integration, prompt engineering, agent orchestration and tool execution, including conversation state, feedback and usage controls. \u00c2 Experience implementing business-process automation, scheduled jobs, reporting, notifications and data-driven workflows. \u00c2 Experience with automated testing, Git-based collaboration, debugging, logging, permissions and secure application behavior . \u00c2 Ability to translate business needs into maintainable software, document technical decisions and collaborate across application, platform and business teams. \u00c2 Creativity, problem solving and the ability to work independently while coordinating effectively within a collaborative team. \u00c2 Preferred Experience \u00c2 Experience with LangGraph , LangChain , Redis, Alembic, Streamlit or Vega-Lite, depending on the application. \u00c2 Familiarity with RAG, vector databases and search pipelines where required by a use case. \u00c2 Experience with MCP-based integrations, A2A or similar agent-interoperability approaches where applicable. \u00c2 Experience with LLM-provider integrations and AI-assisted development harnesses. \u00c2 Understanding of compliance frameworks and data privacy in AI applications. \u00c2 What Success Looks Like in the First 3\u00e2\u0080\u00936 Months \u00c2 Deliver tested AI-enabled application features and workflow automations that address agreed service-delivery needs. \u00c2 Connect agents and application workflows to enterprise data and business actions with appropriate permissions , persistence and auditability. \u00c2 Support reliable operation through monitoring, logging, failure handling and maintainable integrations. \u00c2 Collaborate with global stakeholders through requirements clarification, demonstrations, UAT and release support; maintain clear technical documentation. \u00c2 What We Offer \u00c2 Opportunity to reshape enterprise operations through practical AI deployment. \u00c2 Work on global AI and data automation initiatives with significant business impact. \u00c2 Collaboration with technologists and business leaders. \u00c2 Flexible work arrangements and access to the Percipio learning platform. \u00c2 Participation in internal AI communities, innovation forums and conferences. \u00c2 Ensono Culture Alignment \u00c2 At Ensono, we value curiosity, ownership and collaboration. You will have room to experiment, share ideas and challenge the status quo while working with colleagues to deliver technology that makes a measurable difference. We succeed together by building solutions that are useful, secure and sustainable. \u00c2 Benefits \u00c2 We believe that great work deserves great rewards. In return for your ideas, commitment and ambition, we\u00e2\u0080\u0099ll give you a very competitive base salary and a range of benefits as soon as you join. On top of your highly competitive base salary, we offer: \u00c2 Flexible and remote work opportunities Performance bonus Training and development programs Worldwide career opportunities Community outreach and mentoring opportunities Learning platforms My Benefit system Wellness Platform support from Virgin Pulse Life insurance Lunch card Study leave One paid day off for charity events Sabbatical Extended parental leave Rental or co-financing of office equipment Referral bonus program Please mention the word **STUPENDOUS** and tag RMTA0LjIwOS43LjIxMw== when applying to show you read the job post completely (#RMTA0LjIwOS43LjIxMw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "tags": [
+        "programming"
+      ],
+      "published_at": "2026-12-14T00:20:08+00:00",
+      "remote": true,
+      "metadata": {
+        "salary_min": 0,
+        "salary_max": 0
+      },
+      "fingerprint": "b1b521429c1f3bdbb8ab0f7f5d62d6f0534bdd6b"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target AI Software Engineer at Ensono by foregrounding Python, SQL, CSS, JavaScript, FastAPI and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "Python",
+        "SQL",
+        "CSS",
+        "JavaScript",
+        "FastAPI"
+      ],
+      "missing_resume_keywords": [
+        "Python",
+        "SQL",
+        "CSS",
+        "JavaScript",
+        "FastAPI"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect Python to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect CSS to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
     "score": 74,
     "reasons": [
       "Matched skills: C#, .Net",
@@ -217,7 +274,7 @@
       "company": "CertifyOS",
       "location": "Bengaluru",
       "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
-      "description": "About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. We\u00e2\u0080\u0099re solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healthcare organizations maintain accurate, compliant, and reliable provider networks at scale. Our vision is simple: One API. One provider ID. Frictionless provider data. We\u00e2\u0080\u0099re backed by leading investors and built by a team with deep experience in provider data systems. At CertifyOS, we value authenticity, accountability, collaboration, results, and openness to feedback. We\u00e2\u0080\u0099re building a high-ownership team focused on solving real infrastructure problems that impact millions of patients. About the role This is a 12 month contract role. Technical Support is the team that handles everything our operations team can't solve with a process: platform bugs, data that looks wrong, failed file loads, API and integration issues, and access problems on the client and provider portals. When something needs Engineering, we bring it to them already diagnosed. We are a small team with a clear direction. An AI triage agent and new automations are taking over the routine work, so the people on this team spend their time on judgment: investigating, fixing and preventing. You will help shape that, by telling the Automation team which patterns to automate next and testing what they build. What you will do Investigate and resolve Own technical tickets from first look to confirmed fix: data discrepancies, platform errors, file and API integration failures, portal access and configuration requests. Reproduce issues, query the data, read logs and API responses, and isolate the root cause before you escalate. Fix what's in your reach directly, such as configuration, data corrections and bulk updates, following our change and audit rules. Keep clients and internal teams updated in clear, plain writing, and meet the response and resolution times we commit to. Work with Engineering and Product Escalate only what needs a code change, with steps to reproduce, impact, affected records and evidence attached. Track escalations to closure, verify the fix in production, and tell the people affected. Join incident response when something breaks for many users at once, and write up what happened. Prevent the next ticket Spot repeat problems in the queue and turn them into fixes, product requests, runbooks or automations. Give the Automation team requirements for the triage agent and new automations, test them, and flag where they get it wrong. Write and maintain runbooks, known-issue notes and troubleshooting guides so the wider Support team can solve more on its own. What success looks like in your first 6 months Month 1: You know the platform's main workflows and data model, and you resolve common ticket types on your own. Month 3: You handle a full share of the queue within our response and resolution times, and Engineering rarely sends an escalation back to you for more detail. Month 6: You own at least one recurring problem end to end and have measurably cut the tickets it creates, through a fix, a runbook or an automation. What you will need 3+ years in technical support, support engineering or technical operations for a B2B SaaS product. Working SQL: you can write joins and aggregations to check whether data is right, without help. Hands-on API troubleshooting: reading REST requests and responses, JSON, status codes and auth errors, using tools such as Postman or curl. Experience debugging file-based integrations (CSV, SFTP, scheduled loads) and finding where a record went wrong. Comfort reading application logs and browser developer tools to narrow down a problem. A track record of escalations that engineers can act on straight away. Clear, concise written English for clients, providers and engineers alike. Experience in Jira Service Management or a similar ticketing tool, including queues, SLAs and workflows. Ownership: you follow a ticket through to the confirmed outcome, not just to the hand-off. Nice to have US healthcare data experience: provider data, NPI, credentialing, enrollment or primary source verification. Scripting in Python or similar to automate checks, bulk fixes or reports. Hands-on work with AI support tools, chatbots or workflow automation, such as writing prompts, testing outputs or defining routing rules. Experience in regulated or audit-heavy environments where every data change must be traceable. Incident response and written root-cause analysis with an engineering team. Benefits of Working at Certify At Certify, we\u00e2\u0080\u0099re building with intention and taking care of the people doing the work. Your well-being matters to us. We provide 100% coverage of health, dental, and vision insurance premiums for employees. Our US-based team benefits from unlimited PTO, with at least two weeks off each year to recharge.  In India, employees are supported with health insurance, statutory leave benefits, and additional wellness (menstrual) leave for women. We are an equal opportunity employer committed to building an inclusive environment where everyone feels valued and empowered to do their best work, and we welcome applicants from all backgrounds and experiences. If you require reasonable accommodations during the application process, please contact recruiting@certifyos.com. We are also committed to pay transparency and foster an open culture where compensation conversations are encouraged and respected. Please mention the word **ENCHANT** and tag RMy40Mi4xNTcuMTI4 when applying to show you read the job post completely (#RMy40Mi4xNTcuMTI4). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. We\u00e2\u0080\u0099re solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healthcare organizations maintain accurate, compliant, and reliable provider networks at scale. Our vision is simple: One API. One provider ID. Frictionless provider data. We\u00e2\u0080\u0099re backed by leading investors and built by a team with deep experience in provider data systems. At CertifyOS, we value authenticity, accountability, collaboration, results, and openness to feedback. We\u00e2\u0080\u0099re building a high-ownership team focused on solving real infrastructure problems that impact millions of patients. About the role This is a 12 month contract role. Technical Support is the team that handles everything our operations team can't solve with a process: platform bugs, data that looks wrong, failed file loads, API and integration issues, and access problems on the client and provider portals. When something needs Engineering, we bring it to them already diagnosed. We are a small team with a clear direction. An AI triage agent and new automations are taking over the routine work, so the people on this team spend their time on judgment: investigating, fixing and preventing. You will help shape that, by telling the Automation team which patterns to automate next and testing what they build. What you will do Investigate and resolve Own technical tickets from first look to confirmed fix: data discrepancies, platform errors, file and API integration failures, portal access and configuration requests. Reproduce issues, query the data, read logs and API responses, and isolate the root cause before you escalate. Fix what's in your reach directly, such as configuration, data corrections and bulk updates, following our change and audit rules. Keep clients and internal teams updated in clear, plain writing, and meet the response and resolution times we commit to. Work with Engineering and Product Escalate only what needs a code change, with steps to reproduce, impact, affected records and evidence attached. Track escalations to closure, verify the fix in production, and tell the people affected. Join incident response when something breaks for many users at once, and write up what happened. Prevent the next ticket Spot repeat problems in the queue and turn them into fixes, product requests, runbooks or automations. Give the Automation team requirements for the triage agent and new automations, test them, and flag where they get it wrong. Write and maintain runbooks, known-issue notes and troubleshooting guides so the wider Support team can solve more on its own. What success looks like in your first 6 months Month 1: You know the platform's main workflows and data model, and you resolve common ticket types on your own. Month 3: You handle a full share of the queue within our response and resolution times, and Engineering rarely sends an escalation back to you for more detail. Month 6: You own at least one recurring problem end to end and have measurably cut the tickets it creates, through a fix, a runbook or an automation. What you will need 3+ years in technical support, support engineering or technical operations for a B2B SaaS product. Working SQL: you can write joins and aggregations to check whether data is right, without help. Hands-on API troubleshooting: reading REST requests and responses, JSON, status codes and auth errors, using tools such as Postman or curl. Experience debugging file-based integrations (CSV, SFTP, scheduled loads) and finding where a record went wrong. Comfort reading application logs and browser developer tools to narrow down a problem. A track record of escalations that engineers can act on straight away. Clear, concise written English for clients, providers and engineers alike. Experience in Jira Service Management or a similar ticketing tool, including queues, SLAs and workflows. Ownership: you follow a ticket through to the confirmed outcome, not just to the hand-off. Nice to have US healthcare data experience: provider data, NPI, credentialing, enrollment or primary source verification. Scripting in Python or similar to automate checks, bulk fixes or reports. Hands-on work with AI support tools, chatbots or workflow automation, such as writing prompts, testing outputs or defining routing rules. Experience in regulated or audit-heavy environments where every data change must be traceable. Incident response and written root-cause analysis with an engineering team. Benefits of Working at Certify At Certify, we\u00e2\u0080\u0099re building with intention and taking care of the people doing the work. Your well-being matters to us. We provide 100% coverage of health, dental, and vision insurance premiums for employees. Our US-based team benefits from unlimited PTO, with at least two weeks off each year to recharge.  In India, employees are supported with health insurance, statutory leave benefits, and additional wellness (menstrual) leave for women. We are an equal opportunity employer committed to building an inclusive environment where everyone feels valued and empowered to do their best work, and we welcome applicants from all backgrounds and experiences. If you require reasonable accommodations during the application process, please contact recruiting@certifyos.com. We are also committed to pay transparency and foster an open culture where compensation conversations are encouraged and respected. Please mention the word **ENCHANT** and tag RMTA0LjIwOS43LjIxMw== when applying to show you read the job post completely (#RMTA0LjIwOS43LjIxMw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "tags": [
         "customer support",
         "jira",
@@ -242,22 +299,6 @@
         "salary_max": 0
       },
       "fingerprint": "2c2b94040352f7917afc93b4b79685241448f8c6"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target Technical Support Engineer Contract at CertifyOS by foregrounding Python, SQL and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "Python",
-        "SQL"
-      ],
-      "missing_resume_keywords": [
-        "Python",
-        "SQL"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect Python to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
     }
   },
   {
@@ -279,7 +320,7 @@
       "company": "UST",
       "location": "Trivandrum, Kerala, India",
       "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
-      "description": "Lead II - Software Engineering (.Net Developer) Lead II - Software Engineering (.Net Developer) UST Trivandrum, Kerala, India Actively Hiring 6 days ago",
+      "description": "Lead II - Software Engineering (.Net Developer) Lead II - Software Engineering (.Net Developer) UST Trivandrum, Kerala, India Actively Hiring 1 week ago",
       "tags": [
         ".net"
       ],
@@ -337,7 +378,7 @@
       "company": "Wissen Technology",
       "location": "Pune Division, Maharashtra, India",
       "url": "https://in.linkedin.com/jobs/view/sr-net-developer-wissen-at-wissen-technology-4489742291",
-      "description": "Sr .NET Developer - Wissen Sr .NET Developer - Wissen Wissen Technology Pune Division, Maharashtra, India Actively Hiring 3 weeks ago",
+      "description": "Sr .NET Developer - Wissen Sr .NET Developer - Wissen Wissen Technology Pune Division, Maharashtra, India Actively Hiring 4 weeks ago",
       "tags": [
         ".net"
       ],
@@ -411,35 +452,6 @@
       "Matched skills: .Net",
       "Preferred title match: .net Developer",
       "Search keyword hit: .Net",
-      "Preferred location: India",
-      "Experience requirement not strict"
-    ],
-    "matched_skills": [
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4443990277",
-      "title": ".NET Developer",
-      "company": "Techies Institute",
-      "location": "Ahmedabad, Gujarat, India",
-      "url": "https://in.linkedin.com/jobs/view/net-developer-at-techies-institute-4443990277",
-      "description": ".NET Developer .NET Developer Techies Institute Ahmedabad, Gujarat, India 4 months ago",
-      "tags": [
-        ".net"
-      ],
-      "published_at": "2026-07-22",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "3f7a1976079c98d12c1360637c2657f1581da718"
-    }
-  },
-  {
-    "score": 54,
-    "reasons": [
-      "Matched skills: .Net",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: .Net",
       "Preferred location: Mumbai",
       "Experience requirement not strict"
     ],
@@ -461,6 +473,36 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "0284245282fb71ec8bc71f34335c303a9055f373"
+    }
+  },
+  {
+    "score": 50,
+    "reasons": [
+      "Matched skills: C#, .Net",
+      "Search keyword hit: C#",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      "C#",
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4501954504",
+      "title": "Senior Software Engineer (C#/.Net)",
+      "company": "Payoneer",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-c%23-net-at-payoneer-4501954504",
+      "description": "Senior Software Engineer (C#/.Net) Senior Software Engineer (C#/.Net) Payoneer Gurugram, Haryana, India Actively Hiring 21 hours ago",
+      "tags": [
+        ".net",
+        "c#"
+      ],
+      "published_at": "2026-12-14",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "e2abeadd61d2b8bf66a9f2d904910cfbaf2177e2"
     }
   },
   {
@@ -512,7 +554,7 @@
       "company": "Leadrat Real Estate CRM - Dubai | India",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-net-c%23-at-leadrat-real-estate-crm-dubai-india-4474285326",
-      "description": "Senior Software Engineer \u2013 .NET / C# Senior Software Engineer \u2013 .NET / C# Leadrat Real Estate CRM - Dubai | India Bengaluru, Karnataka, India Be an early applicant 2 months ago",
+      "description": "Senior Software Engineer \u2013 .NET / C# Senior Software Engineer \u2013 .NET / C# Leadrat Real Estate CRM - Dubai | India Bengaluru, Karnataka, India Actively Hiring 2 months ago",
       "tags": [
         ".net",
         "c#"
