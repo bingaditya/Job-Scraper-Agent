@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T16:47:57.925664+00:00",
+  "generated_at": "2026-12-16T23:49:36.631355+00:00",
   "candidate": "Candidate Name",
   "raw_jobs": 80,
   "deduplicated_jobs": 80,
   "shortlisted_jobs": 14,
-  "new_jobs": 1,
+  "new_jobs": 0,
   "notifications_sent": 0,
   "notification_error": null,
   "score_threshold": 45,

@@ -1,5 +1,64 @@
 [
   {
+    "score": 100,
+    "reasons": [
+      "Matched skills: SQL, C#, .Net, Html, CSS",
+      "Search keyword hit: SQL",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      "SQL",
+      "C#",
+      ".Net",
+      "Html",
+      "CSS",
+      "JavaScript"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4450710892",
+      "title": "Dotnet Developer\nJaipur",
+      "company": "VertexPlus",
+      "location": "Jaipur, Rajasthan, India",
+      "url": "https://in.linkedin.com/jobs/view/dotnet-developer%0Ajaipur-at-vertexplus-4450710892",
+      "description": "Description Hello, Greetings of the day..!! Currently we are hiring for dotnet developer, Below are the details. Role: Dotnet Developer Experience: 1+ Year Key Responsibilities Develop, test, and maintain applications using .NET / .NET Core / ASP.NET MVC / Web API Write clean, scalable, and efficient code following best practices Participate in requirement analysis and design discussions Debug, troubleshoot, and resolve application issues Collaborate with front-end developers, QA teams, and other stakeholders Work with databases to design and optimize queries Maintain documentation for code, processes, and workflows Ensure application performance, quality, and responsiveness Required Skills Strong knowledge of C# and .NET Framework / .NET Core Experience with ASP.NET MVC, Web API, or .NET Core APIs Basic understanding of HTML, CSS, JavaScript Hands-on experience with SQL Server / MySQL Knowledge of Entity Framework / LINQ Familiarity with RESTful APIs Understanding of OOP concepts and design patterns Basic knowledge of Git or version control systems",
+      "tags": [
+        "sql",
+        ".net",
+        "c#",
+        "javascript"
+      ],
+      "published_at": "2026-08-07",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "bae448b8cef31d6e0a23958a39611bcfa1d5a0c7"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target Dotnet Developer\nJaipur at VertexPlus by foregrounding SQL, C#, .Net, Html, CSS and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "SQL",
+        "C#",
+        ".Net",
+        "Html",
+        "CSS"
+      ],
+      "missing_resume_keywords": [
+        "SQL",
+        "C#",
+        ".Net",
+        "Html",
+        "CSS"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
     "score": 82,
     "reasons": [
       "Matched skills: Python, SQL, CSS, JavaScript, FastAPI",
@@ -20,7 +79,7 @@
       "company": "Ensono",
       "location": "Europe",
       "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
-      "description": "At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cross-platform certifications, Ensono empowers our clients to keep up with continuous change and embrace innovation. \u00c2 Developing impactful solutions is something we do together at Ensono because Ideas Start Here. Great things happen when many voices are heard, and people are supported to run with their ideas. On our teams, you will be backed by leaders with a passion for our business. This is a place where your ideas can Do Great Things. \u00c2 We can Do Great Things because we have great Associates. The Ensono Core Values unify our diverse talents and are woven into how we do business. \u00c2 Adventure starts here. Here you will be a part of a team that encourages you to master your craft, ask tomorrow\u00e2\u0080\u0099s questions today, and chart your path. Our Associates focus on client impact with curiosity and a feeling of relentless commitment. \u00c2 About the role \u00c2 Join Ensono\u00e2\u0080\u0099s Delivery Efficiency and Improvements team and help make enterprise service delivery smarter, simpler and more effective. You will build practical AI-enabled applications and workflow automations that reduce manual effort, connect teams with trusted information and support better operational decisions. \u00c2 As an AI Software Engineer, you will design, build and maintain production-ready software spanning Python backend services, React/TypeScript user interfaces, enterprise data integrations and AI agents. You will combine strong engineering fundamentals with applied AI to deliver secure, reliable and maintainable solutions. \u00c2 This role offers a mix of backend engineering, full-stack development and agentic AI. The balance will vary by project. You will work with stakeholders across Poland, the UK, the US and India while following Polish working hours. \u00c2 Key Accountabilities \u00c2 Application & Backend Engineering \u00c2 Develop and maintain Python applications, FastAPI services, APIs and business logic supporting service delivery and client engagement. \u00c2 Build intuitive full-stack features with React, TypeScript/JavaScript and CSS, integrating user interfaces with APIs and databases. \u00c2 Create reusable, accessible components for operational dashboards, forms, reporting and workflow tools. \u00c2 Define clear API contracts, validation rules and secure, account-scoped application behaviour; coordinate integration and testing. \u00c2 Applied AI & Agentic Systems \u00c2 Build LLM-powered assistants and agents that securely retrieve enterprise information and carry out authorised business actions. \u00c2 Embed AI capabilities into operational workflows, including summaries, task extraction, reporting, feedback analysis and conversational insights. \u00c2 Develop reliable agent orchestration, asynchronous execution, conversation history, feedback mechanisms and usage monitoring. \u00c2 Data Engineering & Integration \u00c2 Write and optimise SQL queries and connect applications with Snowflake, PostgreSQL and enterprise data sources. \u00c2 Develop database schemas, migrations and data pipelines, including synchronisation and audit metadata. \u00c2 Maintain reliable data access and persistence; investigate data-quality, performance and integration issues. \u00c2 Business Workflow Automation \u00c2 Automate operational workflows such as task management, delegation, approvals, notifications, escalations and lifecycle updates. \u00c2 Build scheduled reporting and communication workflows with appropriate logging , retry handling and failure notifications. \u00c2 Translate business needs into clear technical requirements and practical AI-enabled solutions in partnership with stakeholders. \u00c2 Security, Reliability & Engineering Quality \u00c2 Apply secure access controls, request validation, audit trails and safe configuration practices across applications and integrations. \u00c2 Monitor and improve performance, reliability and AI usage costs; troubleshoot failures using logs, metrics and operational evidence. \u00c2 Write maintainable, tested code and reusable components; keep documentation and deployment guidance current. \u00c2 Contribute to code reviews, defect resolution, user acceptance testing and release coordination across teams. \u00c2 Use AI-assisted development tools responsibly to improve engineering productivity and quality. \u00c2 Experience & Qualifications \u00c2 5+ years of hands-on Python development experience, with practical experience delivering and maintaining enterprise applications. \u00c2 Strong SQL proficiency and practical experience with relational databases, data integration and schema migrations; ability to work with Snowflake and PostgreSQL. \u00c2 Experience with FastAPI , API development, asynchronous processing and application-service integration. \u00c2 Working experience with React and TypeScript/JavaScript, including API integration, reusable components and accessible business interfaces. \u00c2 Practical understanding of LLM integration, prompt engineering, agent orchestration and tool execution, including conversation state, feedback and usage controls. \u00c2 Experience implementing business-process automation, scheduled jobs, reporting, notifications and data-driven workflows. \u00c2 Experience with automated testing, Git-based collaboration, debugging, logging, permissions and secure application behavior . \u00c2 Ability to translate business needs into maintainable software, document technical decisions and collaborate across application, platform and business teams. \u00c2 Creativity, problem solving and the ability to work independently while coordinating effectively within a collaborative team. \u00c2 Preferred Experience \u00c2 Experience with LangGraph , LangChain , Redis, Alembic, Streamlit or Vega-Lite, depending on the application. \u00c2 Familiarity with RAG, vector databases and search pipelines where required by a use case. \u00c2 Experience with MCP-based integrations, A2A or similar agent-interoperability approaches where applicable. \u00c2 Experience with LLM-provider integrations and AI-assisted development harnesses. \u00c2 Understanding of compliance frameworks and data privacy in AI applications. \u00c2 What Success Looks Like in the First 3\u00e2\u0080\u00936 Months \u00c2 Deliver tested AI-enabled application features and workflow automations that address agreed service-delivery needs. \u00c2 Connect agents and application workflows to enterprise data and business actions with appropriate permissions , persistence and auditability. \u00c2 Support reliable operation through monitoring, logging, failure handling and maintainable integrations. \u00c2 Collaborate with global stakeholders through requirements clarification, demonstrations, UAT and release support; maintain clear technical documentation. \u00c2 What We Offer \u00c2 Opportunity to reshape enterprise operations through practical AI deployment. \u00c2 Work on global AI and data automation initiatives with significant business impact. \u00c2 Collaboration with technologists and business leaders. \u00c2 Flexible work arrangements and access to the Percipio learning platform. \u00c2 Participation in internal AI communities, innovation forums and conferences. \u00c2 Ensono Culture Alignment \u00c2 At Ensono, we value curiosity, ownership and collaboration. You will have room to experiment, share ideas and challenge the status quo while working with colleagues to deliver technology that makes a measurable difference. We succeed together by building solutions that are useful, secure and sustainable. \u00c2 Benefits \u00c2 We believe that great work deserves great rewards. In return for your ideas, commitment and ambition, we\u00e2\u0080\u0099ll give you a very competitive base salary and a range of benefits as soon as you join. On top of your highly competitive base salary, we offer: \u00c2 Flexible and remote work opportunities Performance bonus Training and development programs Worldwide career opportunities Community outreach and mentoring opportunities Learning platforms My Benefit system Wellness Platform support from Virgin Pulse Life insurance Lunch card Study leave One paid day off for charity events Sabbatical Extended parental leave Rental or co-financing of office equipment Referral bonus program Please mention the word **STUPENDOUS** and tag RMjAuNTcuMjEuMjQ2 when applying to show you read the job post completely (#RMjAuNTcuMjEuMjQ2). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cross-platform certifications, Ensono empowers our clients to keep up with continuous change and embrace innovation. \u00c2 Developing impactful solutions is something we do together at Ensono because Ideas Start Here. Great things happen when many voices are heard, and people are supported to run with their ideas. On our teams, you will be backed by leaders with a passion for our business. This is a place where your ideas can Do Great Things. \u00c2 We can Do Great Things because we have great Associates. The Ensono Core Values unify our diverse talents and are woven into how we do business. \u00c2 Adventure starts here. Here you will be a part of a team that encourages you to master your craft, ask tomorrow\u00e2\u0080\u0099s questions today, and chart your path. Our Associates focus on client impact with curiosity and a feeling of relentless commitment. \u00c2 About the role \u00c2 Join Ensono\u00e2\u0080\u0099s Delivery Efficiency and Improvements team and help make enterprise service delivery smarter, simpler and more effective. You will build practical AI-enabled applications and workflow automations that reduce manual effort, connect teams with trusted information and support better operational decisions. \u00c2 As an AI Software Engineer, you will design, build and maintain production-ready software spanning Python backend services, React/TypeScript user interfaces, enterprise data integrations and AI agents. You will combine strong engineering fundamentals with applied AI to deliver secure, reliable and maintainable solutions. \u00c2 This role offers a mix of backend engineering, full-stack development and agentic AI. The balance will vary by project. You will work with stakeholders across Poland, the UK, the US and India while following Polish working hours. \u00c2 Key Accountabilities \u00c2 Application & Backend Engineering \u00c2 Develop and maintain Python applications, FastAPI services, APIs and business logic supporting service delivery and client engagement. \u00c2 Build intuitive full-stack features with React, TypeScript/JavaScript and CSS, integrating user interfaces with APIs and databases. \u00c2 Create reusable, accessible components for operational dashboards, forms, reporting and workflow tools. \u00c2 Define clear API contracts, validation rules and secure, account-scoped application behaviour; coordinate integration and testing. \u00c2 Applied AI & Agentic Systems \u00c2 Build LLM-powered assistants and agents that securely retrieve enterprise information and carry out authorised business actions. \u00c2 Embed AI capabilities into operational workflows, including summaries, task extraction, reporting, feedback analysis and conversational insights. \u00c2 Develop reliable agent orchestration, asynchronous execution, conversation history, feedback mechanisms and usage monitoring. \u00c2 Data Engineering & Integration \u00c2 Write and optimise SQL queries and connect applications with Snowflake, PostgreSQL and enterprise data sources. \u00c2 Develop database schemas, migrations and data pipelines, including synchronisation and audit metadata. \u00c2 Maintain reliable data access and persistence; investigate data-quality, performance and integration issues. \u00c2 Business Workflow Automation \u00c2 Automate operational workflows such as task management, delegation, approvals, notifications, escalations and lifecycle updates. \u00c2 Build scheduled reporting and communication workflows with appropriate logging , retry handling and failure notifications. \u00c2 Translate business needs into clear technical requirements and practical AI-enabled solutions in partnership with stakeholders. \u00c2 Security, Reliability & Engineering Quality \u00c2 Apply secure access controls, request validation, audit trails and safe configuration practices across applications and integrations. \u00c2 Monitor and improve performance, reliability and AI usage costs; troubleshoot failures using logs, metrics and operational evidence. \u00c2 Write maintainable, tested code and reusable components; keep documentation and deployment guidance current. \u00c2 Contribute to code reviews, defect resolution, user acceptance testing and release coordination across teams. \u00c2 Use AI-assisted development tools responsibly to improve engineering productivity and quality. \u00c2 Experience & Qualifications \u00c2 5+ years of hands-on Python development experience, with practical experience delivering and maintaining enterprise applications. \u00c2 Strong SQL proficiency and practical experience with relational databases, data integration and schema migrations; ability to work with Snowflake and PostgreSQL. \u00c2 Experience with FastAPI , API development, asynchronous processing and application-service integration. \u00c2 Working experience with React and TypeScript/JavaScript, including API integration, reusable components and accessible business interfaces. \u00c2 Practical understanding of LLM integration, prompt engineering, agent orchestration and tool execution, including conversation state, feedback and usage controls. \u00c2 Experience implementing business-process automation, scheduled jobs, reporting, notifications and data-driven workflows. \u00c2 Experience with automated testing, Git-based collaboration, debugging, logging, permissions and secure application behavior . \u00c2 Ability to translate business needs into maintainable software, document technical decisions and collaborate across application, platform and business teams. \u00c2 Creativity, problem solving and the ability to work independently while coordinating effectively within a collaborative team. \u00c2 Preferred Experience \u00c2 Experience with LangGraph , LangChain , Redis, Alembic, Streamlit or Vega-Lite, depending on the application. \u00c2 Familiarity with RAG, vector databases and search pipelines where required by a use case. \u00c2 Experience with MCP-based integrations, A2A or similar agent-interoperability approaches where applicable. \u00c2 Experience with LLM-provider integrations and AI-assisted development harnesses. \u00c2 Understanding of compliance frameworks and data privacy in AI applications. \u00c2 What Success Looks Like in the First 3\u00e2\u0080\u00936 Months \u00c2 Deliver tested AI-enabled application features and workflow automations that address agreed service-delivery needs. \u00c2 Connect agents and application workflows to enterprise data and business actions with appropriate permissions , persistence and auditability. \u00c2 Support reliable operation through monitoring, logging, failure handling and maintainable integrations. \u00c2 Collaborate with global stakeholders through requirements clarification, demonstrations, UAT and release support; maintain clear technical documentation. \u00c2 What We Offer \u00c2 Opportunity to reshape enterprise operations through practical AI deployment. \u00c2 Work on global AI and data automation initiatives with significant business impact. \u00c2 Collaboration with technologists and business leaders. \u00c2 Flexible work arrangements and access to the Percipio learning platform. \u00c2 Participation in internal AI communities, innovation forums and conferences. \u00c2 Ensono Culture Alignment \u00c2 At Ensono, we value curiosity, ownership and collaboration. You will have room to experiment, share ideas and challenge the status quo while working with colleagues to deliver technology that makes a measurable difference. We succeed together by building solutions that are useful, secure and sustainable. \u00c2 Benefits \u00c2 We believe that great work deserves great rewards. In return for your ideas, commitment and ambition, we\u00e2\u0080\u0099ll give you a very competitive base salary and a range of benefits as soon as you join. On top of your highly competitive base salary, we offer: \u00c2 Flexible and remote work opportunities Performance bonus Training and development programs Worldwide career opportunities Community outreach and mentoring opportunities Learning platforms My Benefit system Wellness Platform support from Virgin Pulse Life insurance Lunch card Study leave One paid day off for charity events Sabbatical Extended parental leave Rental or co-financing of office equipment Referral bonus program Please mention the word **STUPENDOUS** and tag RNC4yMjkuNDMuMTA= when applying to show you read the job post completely (#RNC4yMjkuNDMuMTA=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "tags": [
         "programming"
       ],
@@ -53,53 +112,6 @@
         "Rewrite one impact bullet to connect Python to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
         "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
         "Rewrite one impact bullet to connect CSS to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
-    "score": 74,
-    "reasons": [
-      "Matched skills: C#, .Net",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: C#",
-      "Preferred location: India",
-      "Experience fit around 2+ years"
-    ],
-    "matched_skills": [
-      "C#",
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "3884567313",
-      "title": ".Net Developer \u2013C#",
-      "company": "LatentBridge",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/net-developer-%E2%80%93c%23-at-latentbridge-3884567313",
-      "description": ".Net Developer \u2013C# .Net Developer \u2013C# LatentBridge Pune Division, Maharashtra, India 2 years ago",
-      "tags": [
-        ".net",
-        "c#"
-      ],
-      "published_at": "2024-04-04",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "6781d61ef73107d381e30c9535bf76e979013c3f"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target .Net Developer \u2013C# at LatentBridge by foregrounding C#, .Net and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "C#",
-        ".Net"
-      ],
-      "missing_resume_keywords": [
-        "C#",
-        ".Net"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
       ]
     }
   },
