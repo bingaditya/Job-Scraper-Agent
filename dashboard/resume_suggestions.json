@@ -26,33 +26,5 @@
         "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
       ]
     }
-  },
-  {
-    "job_id": "b1b521429c1f3bdbb8ab0f7f5d62d6f0534bdd6b",
-    "title": "AI Software Engineer",
-    "company": "Ensono",
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target AI Software Engineer at Ensono by foregrounding Python, SQL, CSS, JavaScript, FastAPI and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "Python",
-        "SQL",
-        "CSS",
-        "JavaScript",
-        "FastAPI"
-      ],
-      "missing_resume_keywords": [
-        "Python",
-        "SQL",
-        "CSS",
-        "JavaScript",
-        "FastAPI"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect Python to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect CSS to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
   }
 ]
