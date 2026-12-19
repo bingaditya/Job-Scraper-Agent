@@ -63,5 +63,62 @@
         "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
       ]
     }
+  },
+  {
+    "score": 82,
+    "reasons": [
+      "Matched skills: Azure, SQL, C#, .Net, CI/CD Pipelines",
+      "Search keyword hit: Azure",
+      "Experience fit around 2+ years"
+    ],
+    "matched_skills": [
+      "Azure",
+      "SQL",
+      "C#",
+      ".Net",
+      "CI/CD Pipelines"
+    ],
+    "job": {
+      "source": "remoteok",
+      "source_id": "1139236",
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "company": "Motorola Solutions",
+      "location": "Latin America",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. We\u00e2\u0080\u0099re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that\u00e2\u0080\u0099s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future. Department Overview Welcome to Motorola Solutions. You'll join the CC Insights team as the product moves from pilot to general availability. The team is remote and spread across the US, South Africa, Brazil and India. We build a unified reporting application that combines several analytics products into one AI-assisted experience. Its core is an AI Chat that lets public safety customers query operational data (CAD, 911 call records, evidence management and more) in natural language and turn the answers into custom dashboard widgets. It runs on an internal Data Platform (Databricks and Azure Synapse) with embedded Power BI. Job Description We're looking for two Senior Full Stack Engineers to build features end to end across our Angular frontend, .NET backend and data layer. A large part of our roadmap is the AI Chat, so you'll also work on LLM-powered features: grounding the model in our data, tool calling, accuracy and explainability. You'll work closely with our Data Engineers, our SDET and the other Full Stack Engineers who build the AI Chat. LLM experience isn't required. If you're a strong full stack engineer who is curious about AI and wants to grow in it, we'd like to hear from you. Key Responsibilities Full stack features: Design, build and ship features across an Angular (NgRx) frontend and .NET REST APIs, from UI to database. AI Chat: Extend our natural-language-to-SQL assistant: prompt and system-instruction tuning, schema/ontology grounding, retrieval (RAG), tool/function calling, multi-domain query routing, and conversational refinement of AI-generated charts and widgets. Explainability and trust: Build features that show users how an answer was derived and which data sources were used. Data access and tenancy: Work with Entity Framework Core and SQL Server in a multi-tenant architecture, query Synapse, and make sure tenant isolation and row-level security are respected (including in AI-generated answers). Analytics UI: Build data-rich interfaces, including data grids, charts and embedded Power BI reports. Quality: Write unit and integration tests as part of normal development, and work with the SDET on API, UI and AI regression coverage. Delivery and operations: Use GitHub Actions CI/CD, add structured logging and tracing, and help diagnose production issues. Engineering practice: Take part in design discussions, give constructive code reviews and use AI-assisted development tools effectively. Basic Requirements Bachelor's degree in Computer Science, Computer Engineering or a related field. 5+ years of professional software engineering experience in full stack web application development. Backend: Strong C# and modern .NET ( ASP.NET Core): RESTful APIs, dependency injection, layered/interface-driven design. Frontend: Strong Angular and TypeScript (2+ years of modern Angular), component design, RxJS, and state management with NgRx or a similar pattern. Database: SQL Server and Entity Framework Core: relational schema design and query optimisation. Testing: Writing automated unit and integration tests as a routine part of development. DevOps: Git, pull-request-based workflows and CI/CD pipelines (GitHub Actions or Azure DevOps). Daily use of AI-assisted development tools (e.g. GitHub Copilot, Claude Code, Cursor) as part of your workflow. Advanced (C1) English, written and spoken, for working with globally distributed teams. Travel Requirements None Relocation Provided None Position Type Experienced Referral Payment Plan Yes EEO Statement Motorola Solutions is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion or belief, sex, sexual orientation, gender identity, national origin, disability, veteran status or any other legally-protected characteristic.\u00c2 We are proud of our people-first and community-focused culture, empowering every Motorolan to be their most authentic self and to do their best work to deliver on the promise of a safer world. If you\u00e2\u0080\u0099d like to join our team but feel that you don\u00e2\u0080\u0099t quite meet all of the preferred skills, we\u00e2\u0080\u0099d still love to hear why you think you\u00e2\u0080\u0099d be a great addition to our team. Please mention the word **DIGNIFY** and tag RMTI4LjIwMy4xOTkuMjIx when applying to show you read the job post completely (#RMTI4LjIwMy4xOTkuMjIx). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "tags": [
+        "programming"
+      ],
+      "published_at": "2026-12-18T13:40:09+00:00",
+      "remote": true,
+      "metadata": {
+        "salary_min": 0,
+        "salary_max": 0
+      },
+      "fingerprint": "d526c9e07f8cb6f0b8aede78578a26094a498719"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target Senior Full Stack Software Engineer (C#/.NET and Angular) at Motorola Solutions by foregrounding Azure, SQL, C#, .Net, CI/CD Pipelines and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "Azure",
+        "SQL",
+        "C#",
+        ".Net",
+        "CI/CD Pipelines"
+      ],
+      "missing_resume_keywords": [
+        "Azure",
+        "SQL",
+        "C#",
+        ".Net",
+        "CI/CD Pipelines"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect Azure to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
   }
 ]

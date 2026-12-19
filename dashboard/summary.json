@@ -1,16 +1,20 @@
 {
-  "generated_at": "2026-12-19T11:37:00.745707+00:00",
+  "generated_at": "2026-12-19T16:38:20.329098+00:00",
   "candidate": "Candidate Name",
   "raw_jobs": 60,
   "deduplicated_jobs": 60,
-  "shortlisted_jobs": 1,
-  "new_jobs": 0,
+  "shortlisted_jobs": 2,
+  "new_jobs": 1,
   "notifications_sent": 0,
   "notification_error": null,
   "score_threshold": 45,
   "top_sources": [
     [
       "builtin",
+      1
+    ],
+    [
+      "remoteok",
       1
     ]
   ],
@@ -28,7 +32,7 @@
     {
       "source": "linkedin",
       "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs/search/?keywords=.Net+Developer&location=India&start=0"
+      "error": "429 Client Error: Request denied for url: https://www.linkedin.com/jobs/search/?keywords=.Net+Developer&location=India&start=0"
     },
     {
       "source": "builtin",
