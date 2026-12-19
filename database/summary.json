@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:40:38.108832+00:00",
+  "generated_at": "2026-12-19T04:15:08.893684+00:00",
   "candidate": "Candidate Name",
   "raw_jobs": 80,
   "deduplicated_jobs": 80,
@@ -47,7 +47,7 @@
     {
       "source": "indeed",
       "status": "error",
-      "error": "Indeed page shape changed and parser is not implemented for the new markup."
+      "error": "Indeed blocked automated requests with a security check (403)."
     },
     {
       "source": "naukri",
