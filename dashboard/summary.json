@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T21:11:47.684720+00:00",
+  "generated_at": "2026-12-21T04:26:29.630306+00:00",
   "candidate": "Candidate Name",
   "raw_jobs": 80,
   "deduplicated_jobs": 80,
-  "shortlisted_jobs": 16,
+  "shortlisted_jobs": 17,
   "new_jobs": 0,
   "notifications_sent": 0,
   "notification_error": null,
@@ -11,7 +11,7 @@
   "top_sources": [
     [
       "linkedin",
-      14
+      15
     ],
     [
       "builtin",
