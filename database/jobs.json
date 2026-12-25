@@ -1,169 +1,5 @@
 [
   {
-    "score": 88,
-    "reasons": [
-      "Matched skills: SQL, C#, .Net",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: SQL",
-      "Preferred location: India",
-      "Experience fit around 3+ years"
-    ],
-    "matched_skills": [
-      "SQL",
-      "C#",
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4506309651",
-      "title": ".Net Developer (SJ-IQVIA)",
-      "company": "SE Mentor Solutions",
-      "location": "Kochi, Kerala, India",
-      "url": "https://in.linkedin.com/jobs/view/net-developer-sj-iqvia-at-se-mentor-solutions-4506309651",
-      "description": "Net Developer YOE - 1-3 years Job Description Any Graduate, preferably from Science/Computer Science/Information Technology 0 to 3 years of experience in software development Good knowledge of RDBMS Concepts and ability to write SQL queries, debug SPs, tuning the SQL queries to suggest for improved performance Good knowledge of Dot Net technology and debug code written in C# and .Net Core. Excellent client-facing and communication skills (written and oral) Ability to analyze/interpret the ticket appropriately and seek clarifications when required Good knowledge of ticketing systems like JIRA, CSM, Service Now, etc. Proven ability to learn quickly and adapt well, to apply new skills and evolving processes Must be self-driven, energetic with passion for technology, and provide excellent customer support Able to operate under pressure in time sensitive support environments Good quantitative and analytical skills - working experience in Microsoft Office especially Excel Result and detail-oriented approach to work delivery and output Good organizational, time management and prioritization skills including attention to detail Ability to establish and maintain effective working relationships with Team, Managers and Clients Willingness to work in EMEA & US shift timings on a rotational basis",
-      "tags": [
-        "sql",
-        ".net",
-        "c#"
-      ],
-      "published_at": "2026-12-24",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "a6e3c558a52d452509258e1242e91a7f3805c6e5"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target .Net Developer (SJ-IQVIA) at SE Mentor Solutions by foregrounding SQL, C#, .Net and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "SQL",
-        "C#",
-        ".Net"
-      ],
-      "missing_resume_keywords": [
-        "SQL",
-        "C#",
-        ".Net"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
-    "score": 80,
-    "reasons": [
-      "Matched skills: Azure, SQL, C#, .Net",
-      "Search keyword hit: Azure",
-      "Preferred location: India",
-      "Experience fit around 5+ years"
-    ],
-    "matched_skills": [
-      "Azure",
-      "SQL",
-      "C#",
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4492690722",
-      "title": "Senior .NET Backend Developer",
-      "company": "Northern Trust",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-net-backend-developer-at-northern-trust-4492690722",
-      "description": "About Northern Trust As a global leader in innovative wealth management, asset servicing, asset management and banking services, Northern Trust (Nasdaq: NTRS) is proud to guide the world\u2019s most successful individuals, families, corporations and institutions. Since 1889, we have aligned our efforts with our three guiding Principles That Endure: Service, Expertise, and Integrity. Together, they reflect the three cornerstones of business conduct which we strive to instill in our employees, whom we call partners, and to provide to our clients and the communities we serve worldwide. With more than 135 years of financial experience and over 24,000 partners, we serve the world\u2019s most sophisticated clients using leading technology and exceptional service. About Northern Trust And Omnium Northern Trust provides innovative financial services and guidance to corporations, institutions, affluent families, and individuals globally. With more than 130 years of financial experience and nearly 20,000 partners, we serve some of the world\u2019s most sophisticated clients through leading technology and exceptional service. The Omnium technology organization develops and supports mission-critical financial platforms serving complex investment and asset servicing needs. Omnium supports capabilities across areas including pricing, accounting, trading, financial instrument processing, and regulatory functions. The platform combines internally developed technology with best-in-class partner solutions while maintaining an integrated system of record that provides transparency, control, and operational efficiency. The technologists building and supporting Omnium are thought leaders who work directly with the people who use our software every day. We value engineering ownership, pragmatic innovation, collaboration, continuous learning, and high-quality delivery. Our engineers are expected to understand the business problems they are solving, take ownership of their solutions, and continuously improve the resiliency, performance, security, and maintainability of the platform. Role We are looking for an experienced Senior .NET Backend Developer to join the Omnium engineering team and contribute to the continued modernization and enhancement of our platform. The successful candidate will bring 10+ years of software engineering experience with strong hands-on expertise in C# and .NET backend development. The individual will work on a large and complex codebase supporting critical pricing, accounting, regulatory, and financial-processing capabilities . The role will involve both functional development and technical modernization, including enhancements to existing services, development of new backend capabilities, framework and dependency upgrades, performance improvements, security remediation, and improvements to the overall maintainability and resiliency of the platform. This is a hands-on individual contributor role requiring the ability to independently own complex technical initiatives from analysis and design through implementation, testing, deployment, and production support. The candidate should be comfortable working with minimal technical supervision while collaborating effectively with cross-functional engineering, architecture, product, and business teams. Overall Experience: 10+ years Required Qualifications 10+ years of professional software engineering experience, with significant experience developing enterprise applications and backend services. 5+ years of strong hands-on development experience using C# and modern .NET / .NET Core. Strong experience designing, building, enhancing, and maintaining backend services, REST APIs, and enterprise applications. Strong understanding of ASP.NET Core, including RESTful API development, dependency injection, configuration, middleware, authentication, and authorization. Experience with .NET technologies and frameworks such as ASP.NET Core, Entity Framework Core, and Microsoft authentication and security libraries. Strong experience with SQL Server and T-SQL, including relational data modeling, query development, troubleshooting, and performance optimization. Experience working with large, mature enterprise codebases, including modernization and enhancement of existing applications. Strong understanding of software engineering fundamentals, including object-oriented design, SOLID principles, design patterns, asynchronous programming, concurrency, error handling, and application resiliency. Experience designing and developing secure, scalable, performant, maintainable, and testable production applications. Strong experience with unit testing, debugging, code reviews, source control, automated builds, and CI/CD-based software delivery. Demonstrated ability to independently analyze complex technical problems and drive solutions through completion. Ability to understand business requirements and translate them into well-designed technical solutions. Experience collaborating effectively across engineering, architecture, product, infrastructure, and business teams. Key Responsibilities Design, develop, test, deploy, and maintain backend services and APIs using C# and modern .NET technologies. Enhance and modernize existing Omnium applications supporting pricing, accounting, regulatory, and related financial-processing capabilities. Develop new backend capabilities and extend existing applications to support evolving business and client requirements. Take ownership of complex technical changes from initial analysis and solution design through implementation and production deployment. Develop reusable backend components, services, and libraries that improve engineering consistency and accelerate future development. Produce secure, efficient, maintainable, well-documented, and well-tested code consistent with enterprise engineering standards. Modernize legacy components and dependencies, including .NET framework and runtime upgrades and remediation of technical debt. Identify and address performance, scalability, reliability, security, and resiliency issues across backend applications and services. Troubleshoot complex application and production issues and perform effective root-cause analysis. Participate actively in solution design, technical discussions, code reviews, testing, and continuous improvement of engineering practices. Work closely with other Omnium and enterprise technology teams on cross-application dependencies and strategic technology initiatives. Contribute to improvements in automated testing, CI/CD, observability, application monitoring, and overall software delivery quality. Participate in production support and ensure applications meet appropriate operational, resiliency, and service-level expectations. Proactively identify opportunities to simplify the technology landscape, reduce technical debt, and improve engineering efficiency. Financial Services Experience working within financial services, capital markets, asset servicing, investment accounting, pricing, or trading platforms. Experience developing systems supporting high-volume or complex financial transactions. Understanding of financial instruments, pricing, accounting, or regulatory processing is advantageous. Azure and Cloud Hands-on experience with Microsoft Azure, particularly building, deploying, or supporting enterprise applications and backend services in Azure. Familiarity with Azure technologies such as Azure Kubernetes Service (AKS), App Service, Azure Functions, Azure SQL, Storage, Key Vault, API Management, and Azure Monitor/Application Insights. Experience with cloud-native and containerized application development, including Docker and Kubernetes. Familiarity with cloud architecture principles involving scalability, resiliency, security, observability, and automated deployment. Experience with messaging or event-driven architectures using technologies such as Kafka or Azure messaging services. AI and Generative AI Exposure to Artificial Intelligence, Generative AI, and Large Language Model technologies is a plus. Experience integrating enterprise applications with LLMs, AI APIs, or AI-enabled services is advantageous. Familiarity with Azure AI services, Azure OpenAI, or similar enterprise AI platforms. Understanding of how AI capabilities can be securely integrated into existing enterprise applications and engineering workflows. Familiarity with AI engineering concepts such as prompt engineering, evaluation, observability, security, responsible AI, and production integration is desirable. Interest in identifying practical opportunities to apply AI to improve software engineering, operational processes, or financial-services workflows. Additional Technology Experience with application observability, telemetry, logging, and production monitoring. Familiarity with distributed systems, microservices, and event-driven architectures. Exposure to Go or Node.js development is a plus. Professional Skills Highly motivated, self-directed, and accountable for delivering results. Strong analytical, problem-solving, and critical-thinking skills. Demonstrates the ability to investigate beyond the immediate symptoms of a problem and identify underlying technical or process issues. Able to understand complex technical and business concepts quickly. Detail-oriented while maintaining an understanding of broader architectural and business impacts. Comfortable working in a complex technology environment with changing priorities and multiple concurrent deliverables. Demonstrated ability to independently manage complex assignments and drive them through completion. Proactively identifies opportunities to improve engineering quality, operational efficiency, platform stability, and maintainability. Strong written and verbal communication skills. Able to communicate complex technical concepts and recommendations clearly to both technical and non-technical stakeholders. Strong collaboration and interpersonal skills, with the ability to work effectively across teams and organizational boundaries. Demonstrates a strong sense of ownership, accountability, engineering discipline, and commitment to quality. Working with Us As a Northern Trust partner, you will be part of a flexible and collaborative work culture, which has a strong history of financial strength and stability. Movement within the organization is encouraged, senior leaders are accessible, and you can take pride in working for a company committed to an inclusive workplace and assisting the communities we serve. Philanthropy is deeply rooted in Northern Trust\u2019s history and is an essential element of our culture. Employees around the world give their time and talent to work for the greater good of their communities. Reasonable Accommodation Northern Trust is committed to working with and providing adjustments to individuals with health conditions and disabilities. If you need a reasonable accommodation for any part of the employment process, please email our HR Service Center at MyHRHelp@ntrs.com, or alternatively you can discuss your individual requirements with the recruiter you are working with. About Our Bangalore Office The Northern Trust Bangalore office, established in 2005, is home to over 5,600 employees. In this stunning office space, we offer fantastic amenities which include our Arrival Hub - Jungle, the GameZone, and the Employee Experience Zone that appeal to both clients and employees. Learn more.",
-      "tags": [
-        "azure",
-        "sql",
-        ".net",
-        "c#",
-        "ci/cd"
-      ],
-      "published_at": "2026-12-15",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "25a0900a5a34b79bdfede5a1b2399fb83a040de2"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target Senior .NET Backend Developer at Northern Trust by foregrounding Azure, SQL, C#, .Net and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "Azure",
-        "SQL",
-        "C#",
-        ".Net"
-      ],
-      "missing_resume_keywords": [
-        "Azure",
-        "SQL",
-        "C#",
-        ".Net"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect Azure to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
-    "score": 68,
-    "reasons": [
-      "Matched skills: SQL, C#, .Net, JavaScript",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: SQL",
-      "Preferred location: India",
-      "Role asks for 9+ years"
-    ],
-    "matched_skills": [
-      "SQL",
-      "C#",
-      ".Net",
-      "JavaScript"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4473621570",
-      "title": "Lead II - Software Engineering (.Net Developer)",
-      "company": "UST",
-      "location": "Trivandrum, Kerala, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
-      "description": "Role Description Experience: 7 to 9 years . We are looking for a highly motivated and experienced Senior .NET Developer with expertise in ASP.NET using C#. This role is ideal for a seasoned backend engineer who is passionate about expanding their skillset and transitioning into a Full Stack Developer role. You will be instrumental in building robust backend systems while actively learning and contributing to our modern front-end frameworks, specifically React. Strong emphasis on ASP.NET (Web Forms, MVC, or Core) and C#. - Proficiency in database design and development, including SQL Server (or other relational databases like PostgreSQL, MySQL), T-SQL, stored procedures, and query optimization. - Solid understanding of Object-Oriented Programming (OOP) principles, design patterns, and clean architecture. - Experience with RESTful API design and development. - Familiarity with version control systems, particularly Git. - Understanding of software testing principles (unit, integration, end-to-end testing). - A strong eagerness and proven capacity to learn and adapt to new technologies, specifically modern JavaScript frameworks like React. Experience in the financial domain or understanding of investment banking workflows. Excellent problem-solving, analytical, and debugging skills. Skills NET, C#, Microsoft SQL Server, REST, React, Git, Unit Testing",
-      "tags": [
-        "sql",
-        ".net",
-        "c#",
-        "javascript"
-      ],
-      "published_at": "2026-12-07",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target Lead II - Software Engineering (.Net Developer) at UST by foregrounding SQL, C#, .Net, JavaScript and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "SQL",
-        "C#",
-        ".Net",
-        "JavaScript"
-      ],
-      "missing_resume_keywords": [
-        "SQL",
-        "C#",
-        ".Net",
-        "JavaScript"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
     "score": 64,
     "reasons": [
       "Matched skills: SQL, C#, .Net",
@@ -215,52 +51,136 @@
     }
   },
   {
-    "score": 64,
+    "score": 58,
     "reasons": [
-      "Matched skills: Azure, C#, .Net",
+      "Matched skills: Azure, CI/CD Pipelines, FastAPI",
       "Search keyword hit: Azure",
-      "Preferred location: India",
-      "Experience requirement not strict"
+      "Experience fit around 3+ years"
     ],
     "matched_skills": [
       "Azure",
-      "C#",
+      "CI/CD Pipelines",
+      "FastAPI"
+    ],
+    "job": {
+      "source": "remoteok",
+      "source_id": "1139508",
+      "title": "AI/ML Engineer",
+      "company": "Solvative",
+      "location": "Asia",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+      "description": "AI/ML Engineer Company: Solvative Experience: 2\u00e2\u0080\u00933 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2\u00e2\u0080\u00933 years of experience in developing and implementing production-grade AI/ML solutions. The ideal candidate should have strong fundamentals in Machine Learning, predictive analytics, and classification algorithms, along with practical experience building reliable, scalable AI systems. We are specifically looking for candidates who have implemented real-world AI solutions in production environments, beyond basic LLM API integrations or API wrapper development. Key Responsibilities Design, develop, train, and deploy machine learning models for real-world business problems. Implement predictive analytics and classification algorithms. Build production-ready AI applications using modern AI architectures. Develop Graph-based RAG and Multimodal RAG systems. Implement role-based access control (RBAC) within AI applications. Design and implement context engineering and tool/function-calling approaches. Implement AI guardrails for security, safety, and response reliability. Develop monitoring, tracing, and observability mechanisms for AI applications. Ensure system reliability, scalability, performance, and maintainability. Monitor deployed ML models and continuously improve their performance. Required Technical Skills 1. Machine Learning Strong hands-on experience in Machine Learning. Experience with predictive analytics and classification algorithms. Knowledge of regression, decision trees, random forests, XGBoost, and clustering. 2. Production-Level AI Implementation Experience implementing and deploying production-level AI solutions. Experience building end-to-end AI applications, not just LLM API wrappers. Understanding of production AI architecture and scalability. 3. AI Security and Access Control Experience implementing Role-Based Access Control (RBAC) in AI systems. Understanding of AI security, data access permissions, and user-level authorization. Experience implementing guardrails for AI applications. 4. LLM Engineering and Context Engineering Understanding of context engineering techniques. Experience with tool-based calling / function calling approaches. Ability to design and manage context for AI applications. 5. RAG Architecture Hands-on experience with Graph-based RAG. Experience implementing Multimodal RAG systems. Understanding of retrieval strategies, embeddings, vector databases, and knowledge graphs. 6. Monitoring, Observability and Reliability Experience implementing monitoring and tracing for AI applications. Understanding of AI observability and reliability. Experience with logging, error tracking, performance monitoring, and debugging. Ability to build reliable and scalable AI systems. Good to Have Experience with LangChain, LangGraph or similar AI frameworks. Knowledge of vector databases such as Pinecone, FAISS, Weaviate or ChromaDB. Experience with FastAPI or Flask. Familiarity with Docker and cloud platforms (AWS, Azure or GCP). Knowledge of MLOps and CI/CD pipelines. Candidate Expectations 2\u00e2\u0080\u00933 years of relevant hands-on AI/ML experience. Should be able to explain real-world production AI implementations. Must have practical experience in Machine Learning and predictive modelling. Should have implemented AI guardrails, monitoring, tracing, and access control. Must have exposure to Graph RAG and Multimodal RAG architectures. Important: Candidates whose experience is limited to ChatGPT/Gemini API integration, prompt engineering, or basic LLM API wrappers without actual ML and production AI implementation will not be suitable. Why Solvative? \u00e2\u0080\u00a2 Top-of-the-line Apple laptops for increased mobility and better productivity. \u00e2\u0080\u00a2 Medical insurance for all permanent employees. \u00e2\u0080\u00a2 The opportunity to work with an organization that believes in investing in its employees\u00e2\u0080\u0099growth. \u00e2\u0080\u00a2 An informal work environment that lets you have fun while being productive. \u00e2\u0080\u00a2 Lots of fun activities: we take over a nearby restaurant every last Friday of the month, tickets to all Marvel movies for the entire team, company picnics, and more! Please mention the word **THANK** and tag RMjAuOTkuMjQ2LjIwNg== when applying to show you read the job post completely (#RMjAuOTkuMjQ2LjIwNg==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "tags": [
+        "programming"
+      ],
+      "published_at": "2026-12-24T08:20:20+00:00",
+      "remote": true,
+      "metadata": {
+        "salary_min": 0,
+        "salary_max": 0
+      },
+      "fingerprint": "69ff4cd3b575d0fd7e8cbd060169734e6d6f01dd"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target AI/ML Engineer at Solvative by foregrounding Azure, CI/CD Pipelines, FastAPI and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "Azure",
+        "CI/CD Pipelines",
+        "FastAPI"
+      ],
+      "missing_resume_keywords": [
+        "Azure",
+        "CI/CD Pipelines",
+        "FastAPI"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect Azure to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect CI/CD Pipelines to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect FastAPI to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 58,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience fit around 2+ years"
+    ],
+    "matched_skills": [
       ".Net"
     ],
     "job": {
       "source": "linkedin",
-      "source_id": "4306129222",
-      "title": "Dotnet Developer",
-      "company": "VAYUZ Technologies",
-      "location": "Coimbatore, Tamil Nadu, India",
-      "url": "https://in.linkedin.com/jobs/view/dotnet-developer-at-vayuz-technologies-4306129222",
-      "description": "Performs implementation of high level design and specifications. Develops low level design, class diagrams, flow charts. Performs Unit testing of individually developed components and fix errors, if any Assist in preparation of design, technical reference & operational documentation, packaging document in collaboration with the Lead. Strives for technology innovation in terms of exploring new and efficient ways of writing code Is responsible for writing simple, reusable code by following coding standards Ensure proper documentation of implementation and reviews. Ensure timely follow ups and escalations with leads with respect to any process gaps/risks/impediments. Skills:- ASP.NET, C# and Microsoft Windows Azure",
+      "source_id": "3882088531",
+      "title": "Senior .Net Developer",
+      "company": "ARS Traffic & Transport Technology (India)",
+      "location": "Trivandrum, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-net-developer-at-ars-traffic-transport-technology-india-3882088531",
+      "description": "Senior .Net Developer Senior .Net Developer ARS Traffic & Transport Technology (India) Trivandrum, Kerala, India 2 years ago",
       "tags": [
-        "azure",
-        ".net",
-        "c#"
+        ".net"
       ],
-      "published_at": "2025-09-30",
+      "published_at": "2024-04-03",
       "remote": false,
       "metadata": {},
-      "fingerprint": "84ce8f1b56bb86d0f392eb9238338c8fe555383f"
+      "fingerprint": "f13123ef4b0307ae00083df6463ac78f65781e40"
     },
     "resume_suggestion": {
       "mode": "rules",
-      "summary": "Target Dotnet Developer at VAYUZ Technologies by foregrounding Azure, C#, .Net and mirroring the role language without adding new claims.",
+      "summary": "Target Senior .Net Developer at ARS Traffic & Transport Technology (India) by foregrounding .Net and mirroring the role language without adding new claims.",
       "keywords_to_emphasize": [
-        "Azure",
-        "C#",
         ".Net"
       ],
       "missing_resume_keywords": [
-        "Azure",
-        "C#",
         ".Net"
       ],
       "bullet_suggestions": [
-        "Rewrite one impact bullet to connect Azure to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4506309651",
+      "title": ".Net Developer (SJ-IQVIA)",
+      "company": "SE Mentor Solutions",
+      "location": "Kochi, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-sj-iqvia-at-se-mentor-solutions-4506309651",
+      "description": ".Net Developer (SJ-IQVIA) .Net Developer (SJ-IQVIA) SE Mentor Solutions Kochi, Kerala, India Be an early applicant 1 day ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-12-24",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "a6e3c558a52d452509258e1242e91a7f3805c6e5"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target .Net Developer (SJ-IQVIA) at SE Mentor Solutions by foregrounding .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        ".Net"
+      ],
+      "bullet_suggestions": [
         "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
       ]
     }
@@ -284,7 +204,7 @@
       "company": "BNP Paribas",
       "location": "Tamil Nadu, India",
       "url": "https://in.linkedin.com/jobs/view/net-developer-at-bnp-paribas-4495502924",
-      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India Actively Hiring 6 days ago",
+      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India Actively Hiring 1 week ago",
       "tags": [
         ".net"
       ],
@@ -292,6 +212,19 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "36b77a2ded6fbd30fb5147b0899ac94fe1794442"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target .Net Developer at BNP Paribas by foregrounding .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
     }
   },
   {
@@ -321,6 +254,35 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "edad790ef4c238e0a5be7bd57c9a5758e4cd291b"
+    }
+  },
+  {
+    "score": 54,
+    "reasons": [
+      "Matched skills: .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: .Net",
+      "Preferred location: India",
+      "Experience requirement not strict"
+    ],
+    "matched_skills": [
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4473621570",
+      "title": "Lead II - Software Engineering (.Net Developer)",
+      "company": "UST",
+      "location": "Trivandrum, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
+      "description": "Lead II - Software Engineering (.Net Developer) Lead II - Software Engineering (.Net Developer) UST Trivandrum, Kerala, India Actively Hiring 2 weeks ago",
+      "tags": [
+        ".net"
+      ],
+      "published_at": "2026-12-07",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
     }
   },
   {
