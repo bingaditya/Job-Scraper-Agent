@@ -1,5 +1,113 @@
 [
   {
+    "score": 88,
+    "reasons": [
+      "Matched skills: SQL, C#, .Net",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: SQL",
+      "Preferred location: India",
+      "Experience fit around 3+ years"
+    ],
+    "matched_skills": [
+      "SQL",
+      "C#",
+      ".Net"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4506309651",
+      "title": ".Net Developer (SJ-IQVIA)",
+      "company": "SE Mentor Solutions",
+      "location": "Kochi, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/net-developer-sj-iqvia-at-se-mentor-solutions-4506309651",
+      "description": "Net Developer YOE - 1-3 years Job Description Any Graduate, preferably from Science/Computer Science/Information Technology 0 to 3 years of experience in software development Good knowledge of RDBMS Concepts and ability to write SQL queries, debug SPs, tuning the SQL queries to suggest for improved performance Good knowledge of Dot Net technology and debug code written in C# and .Net Core. Excellent client-facing and communication skills (written and oral) Ability to analyze/interpret the ticket appropriately and seek clarifications when required Good knowledge of ticketing systems like JIRA, CSM, Service Now, etc. Proven ability to learn quickly and adapt well, to apply new skills and evolving processes Must be self-driven, energetic with passion for technology, and provide excellent customer support Able to operate under pressure in time sensitive support environments Good quantitative and analytical skills - working experience in Microsoft Office especially Excel Result and detail-oriented approach to work delivery and output Good organizational, time management and prioritization skills including attention to detail Ability to establish and maintain effective working relationships with Team, Managers and Clients Willingness to work in EMEA & US shift timings on a rotational basis",
+      "tags": [
+        "sql",
+        ".net",
+        "c#"
+      ],
+      "published_at": "2026-12-24",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "a6e3c558a52d452509258e1242e91a7f3805c6e5"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target .Net Developer (SJ-IQVIA) at SE Mentor Solutions by foregrounding SQL, C#, .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "SQL",
+        "C#",
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        "SQL",
+        "C#",
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
+    "score": 68,
+    "reasons": [
+      "Matched skills: SQL, C#, .Net, JavaScript",
+      "Preferred title match: .net Developer",
+      "Search keyword hit: SQL",
+      "Preferred location: India",
+      "Role asks for 9+ years"
+    ],
+    "matched_skills": [
+      "SQL",
+      "C#",
+      ".Net",
+      "JavaScript"
+    ],
+    "job": {
+      "source": "linkedin",
+      "source_id": "4473621570",
+      "title": "Lead II - Software Engineering (.Net Developer)",
+      "company": "UST",
+      "location": "Trivandrum, Kerala, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
+      "description": "Role Description Experience: 7 to 9 years . We are looking for a highly motivated and experienced Senior .NET Developer with expertise in ASP.NET using C#. This role is ideal for a seasoned backend engineer who is passionate about expanding their skillset and transitioning into a Full Stack Developer role. You will be instrumental in building robust backend systems while actively learning and contributing to our modern front-end frameworks, specifically React. Strong emphasis on ASP.NET (Web Forms, MVC, or Core) and C#. - Proficiency in database design and development, including SQL Server (or other relational databases like PostgreSQL, MySQL), T-SQL, stored procedures, and query optimization. - Solid understanding of Object-Oriented Programming (OOP) principles, design patterns, and clean architecture. - Experience with RESTful API design and development. - Familiarity with version control systems, particularly Git. - Understanding of software testing principles (unit, integration, end-to-end testing). - A strong eagerness and proven capacity to learn and adapt to new technologies, specifically modern JavaScript frameworks like React. Experience in the financial domain or understanding of investment banking workflows. Excellent problem-solving, analytical, and debugging skills. Skills NET, C#, Microsoft SQL Server, REST, React, Git, Unit Testing",
+      "tags": [
+        "sql",
+        ".net",
+        "c#",
+        "javascript"
+      ],
+      "published_at": "2026-12-07",
+      "remote": false,
+      "metadata": {},
+      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target Lead II - Software Engineering (.Net Developer) at UST by foregrounding SQL, C#, .Net, JavaScript and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        "SQL",
+        "C#",
+        ".Net",
+        "JavaScript"
+      ],
+      "missing_resume_keywords": [
+        "SQL",
+        "C#",
+        ".Net",
+        "JavaScript"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect SQL to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
+    }
+  },
+  {
     "score": 64,
     "reasons": [
       "Matched skills: SQL, C#, .Net",
@@ -69,7 +177,7 @@
       "company": "Solvative",
       "location": "Asia",
       "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
-      "description": "AI/ML Engineer Company: Solvative Experience: 2\u00e2\u0080\u00933 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2\u00e2\u0080\u00933 years of experience in developing and implementing production-grade AI/ML solutions. The ideal candidate should have strong fundamentals in Machine Learning, predictive analytics, and classification algorithms, along with practical experience building reliable, scalable AI systems. We are specifically looking for candidates who have implemented real-world AI solutions in production environments, beyond basic LLM API integrations or API wrapper development. Key Responsibilities Design, develop, train, and deploy machine learning models for real-world business problems. Implement predictive analytics and classification algorithms. Build production-ready AI applications using modern AI architectures. Develop Graph-based RAG and Multimodal RAG systems. Implement role-based access control (RBAC) within AI applications. Design and implement context engineering and tool/function-calling approaches. Implement AI guardrails for security, safety, and response reliability. Develop monitoring, tracing, and observability mechanisms for AI applications. Ensure system reliability, scalability, performance, and maintainability. Monitor deployed ML models and continuously improve their performance. Required Technical Skills 1. Machine Learning Strong hands-on experience in Machine Learning. Experience with predictive analytics and classification algorithms. Knowledge of regression, decision trees, random forests, XGBoost, and clustering. 2. Production-Level AI Implementation Experience implementing and deploying production-level AI solutions. Experience building end-to-end AI applications, not just LLM API wrappers. Understanding of production AI architecture and scalability. 3. AI Security and Access Control Experience implementing Role-Based Access Control (RBAC) in AI systems. Understanding of AI security, data access permissions, and user-level authorization. Experience implementing guardrails for AI applications. 4. LLM Engineering and Context Engineering Understanding of context engineering techniques. Experience with tool-based calling / function calling approaches. Ability to design and manage context for AI applications. 5. RAG Architecture Hands-on experience with Graph-based RAG. Experience implementing Multimodal RAG systems. Understanding of retrieval strategies, embeddings, vector databases, and knowledge graphs. 6. Monitoring, Observability and Reliability Experience implementing monitoring and tracing for AI applications. Understanding of AI observability and reliability. Experience with logging, error tracking, performance monitoring, and debugging. Ability to build reliable and scalable AI systems. Good to Have Experience with LangChain, LangGraph or similar AI frameworks. Knowledge of vector databases such as Pinecone, FAISS, Weaviate or ChromaDB. Experience with FastAPI or Flask. Familiarity with Docker and cloud platforms (AWS, Azure or GCP). Knowledge of MLOps and CI/CD pipelines. Candidate Expectations 2\u00e2\u0080\u00933 years of relevant hands-on AI/ML experience. Should be able to explain real-world production AI implementations. Must have practical experience in Machine Learning and predictive modelling. Should have implemented AI guardrails, monitoring, tracing, and access control. Must have exposure to Graph RAG and Multimodal RAG architectures. Important: Candidates whose experience is limited to ChatGPT/Gemini API integration, prompt engineering, or basic LLM API wrappers without actual ML and production AI implementation will not be suitable. Why Solvative? \u00e2\u0080\u00a2 Top-of-the-line Apple laptops for increased mobility and better productivity. \u00e2\u0080\u00a2 Medical insurance for all permanent employees. \u00e2\u0080\u00a2 The opportunity to work with an organization that believes in investing in its employees\u00e2\u0080\u0099growth. \u00e2\u0080\u00a2 An informal work environment that lets you have fun while being productive. \u00e2\u0080\u00a2 Lots of fun activities: we take over a nearby restaurant every last Friday of the month, tickets to all Marvel movies for the entire team, company picnics, and more! Please mention the word **THANK** and tag RMjAuOTkuMjQ2LjIwNg== when applying to show you read the job post completely (#RMjAuOTkuMjQ2LjIwNg==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "AI/ML Engineer Company: Solvative Experience: 2\u00e2\u0080\u00933 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2\u00e2\u0080\u00933 years of experience in developing and implementing production-grade AI/ML solutions. The ideal candidate should have strong fundamentals in Machine Learning, predictive analytics, and classification algorithms, along with practical experience building reliable, scalable AI systems. We are specifically looking for candidates who have implemented real-world AI solutions in production environments, beyond basic LLM API integrations or API wrapper development. Key Responsibilities Design, develop, train, and deploy machine learning models for real-world business problems. Implement predictive analytics and classification algorithms. Build production-ready AI applications using modern AI architectures. Develop Graph-based RAG and Multimodal RAG systems. Implement role-based access control (RBAC) within AI applications. Design and implement context engineering and tool/function-calling approaches. Implement AI guardrails for security, safety, and response reliability. Develop monitoring, tracing, and observability mechanisms for AI applications. Ensure system reliability, scalability, performance, and maintainability. Monitor deployed ML models and continuously improve their performance. Required Technical Skills 1. Machine Learning Strong hands-on experience in Machine Learning. Experience with predictive analytics and classification algorithms. Knowledge of regression, decision trees, random forests, XGBoost, and clustering. 2. Production-Level AI Implementation Experience implementing and deploying production-level AI solutions. Experience building end-to-end AI applications, not just LLM API wrappers. Understanding of production AI architecture and scalability. 3. AI Security and Access Control Experience implementing Role-Based Access Control (RBAC) in AI systems. Understanding of AI security, data access permissions, and user-level authorization. Experience implementing guardrails for AI applications. 4. LLM Engineering and Context Engineering Understanding of context engineering techniques. Experience with tool-based calling / function calling approaches. Ability to design and manage context for AI applications. 5. RAG Architecture Hands-on experience with Graph-based RAG. Experience implementing Multimodal RAG systems. Understanding of retrieval strategies, embeddings, vector databases, and knowledge graphs. 6. Monitoring, Observability and Reliability Experience implementing monitoring and tracing for AI applications. Understanding of AI observability and reliability. Experience with logging, error tracking, performance monitoring, and debugging. Ability to build reliable and scalable AI systems. Good to Have Experience with LangChain, LangGraph or similar AI frameworks. Knowledge of vector databases such as Pinecone, FAISS, Weaviate or ChromaDB. Experience with FastAPI or Flask. Familiarity with Docker and cloud platforms (AWS, Azure or GCP). Knowledge of MLOps and CI/CD pipelines. Candidate Expectations 2\u00e2\u0080\u00933 years of relevant hands-on AI/ML experience. Should be able to explain real-world production AI implementations. Must have practical experience in Machine Learning and predictive modelling. Should have implemented AI guardrails, monitoring, tracing, and access control. Must have exposure to Graph RAG and Multimodal RAG architectures. Important: Candidates whose experience is limited to ChatGPT/Gemini API integration, prompt engineering, or basic LLM API wrappers without actual ML and production AI implementation will not be suitable. Why Solvative? \u00e2\u0080\u00a2 Top-of-the-line Apple laptops for increased mobility and better productivity. \u00e2\u0080\u00a2 Medical insurance for all permanent employees. \u00e2\u0080\u00a2 The opportunity to work with an organization that believes in investing in its employees\u00e2\u0080\u0099growth. \u00e2\u0080\u00a2 An informal work environment that lets you have fun while being productive. \u00e2\u0080\u00a2 Lots of fun activities: we take over a nearby restaurant every last Friday of the month, tickets to all Marvel movies for the entire team, company picnics, and more! Please mention the word **THANK** and tag RMTMyLjE5Ni44MC4xNTQ= when applying to show you read the job post completely (#RMTMyLjE5Ni44MC4xNTQ=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "tags": [
         "programming"
       ],
@@ -157,54 +265,12 @@
     ],
     "job": {
       "source": "linkedin",
-      "source_id": "4506309651",
-      "title": ".Net Developer (SJ-IQVIA)",
-      "company": "SE Mentor Solutions",
-      "location": "Kochi, Kerala, India",
-      "url": "https://in.linkedin.com/jobs/view/net-developer-sj-iqvia-at-se-mentor-solutions-4506309651",
-      "description": ".Net Developer (SJ-IQVIA) .Net Developer (SJ-IQVIA) SE Mentor Solutions Kochi, Kerala, India Be an early applicant 1 day ago",
-      "tags": [
-        ".net"
-      ],
-      "published_at": "2026-12-24",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "a6e3c558a52d452509258e1242e91a7f3805c6e5"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target .Net Developer (SJ-IQVIA) at SE Mentor Solutions by foregrounding .Net and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        ".Net"
-      ],
-      "missing_resume_keywords": [
-        ".Net"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
-    "score": 54,
-    "reasons": [
-      "Matched skills: .Net",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: .Net",
-      "Preferred location: India",
-      "Experience requirement not strict"
-    ],
-    "matched_skills": [
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
       "source_id": "4495502924",
       "title": ".Net Developer",
       "company": "BNP Paribas",
       "location": "Tamil Nadu, India",
       "url": "https://in.linkedin.com/jobs/view/net-developer-at-bnp-paribas-4495502924",
-      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India Actively Hiring 1 week ago",
+      "description": ".Net Developer .Net Developer BNP Paribas Tamil Nadu, India 1 week ago",
       "tags": [
         ".net"
       ],
@@ -212,19 +278,6 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "36b77a2ded6fbd30fb5147b0899ac94fe1794442"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target .Net Developer at BNP Paribas by foregrounding .Net and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        ".Net"
-      ],
-      "missing_resume_keywords": [
-        ".Net"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
     }
   },
   {
@@ -246,7 +299,7 @@
       "company": "Wipro",
       "location": "Mumbai Metropolitan Region",
       "url": "https://in.linkedin.com/jobs/view/sr-net-developer-at-wipro-4502643844",
-      "description": "Sr .NET Developer Sr .NET Developer Wipro Mumbai Metropolitan Region Actively Hiring 1 week ago",
+      "description": "Sr .NET Developer Sr .NET Developer Wipro Mumbai Metropolitan Region 1 week ago",
       "tags": [
         ".net"
       ],
@@ -270,41 +323,12 @@
     ],
     "job": {
       "source": "linkedin",
-      "source_id": "4473621570",
-      "title": "Lead II - Software Engineering (.Net Developer)",
-      "company": "UST",
-      "location": "Trivandrum, Kerala, India",
-      "url": "https://in.linkedin.com/jobs/view/lead-ii-software-engineering-net-developer-at-ust-4473621570",
-      "description": "Lead II - Software Engineering (.Net Developer) Lead II - Software Engineering (.Net Developer) UST Trivandrum, Kerala, India Actively Hiring 2 weeks ago",
-      "tags": [
-        ".net"
-      ],
-      "published_at": "2026-12-07",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "eed67c0fd1d9b74ce6fa1ef72b2d680b5d6f843c"
-    }
-  },
-  {
-    "score": 54,
-    "reasons": [
-      "Matched skills: .Net",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: .Net",
-      "Preferred location: India",
-      "Experience requirement not strict"
-    ],
-    "matched_skills": [
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
       "source_id": "4489742291",
       "title": "Sr .NET Developer - Wissen",
       "company": "Wissen Technology",
       "location": "Pune Division, Maharashtra, India",
       "url": "https://in.linkedin.com/jobs/view/sr-net-developer-wissen-at-wissen-technology-4489742291",
-      "description": "Sr .NET Developer - Wissen Sr .NET Developer - Wissen Wissen Technology Pune Division, Maharashtra, India Actively Hiring 1 month ago",
+      "description": "Sr .NET Developer - Wissen Sr .NET Developer - Wissen Wissen Technology Pune Division, Maharashtra, India 1 month ago",
       "tags": [
         ".net"
       ],
@@ -333,7 +357,7 @@
       "company": "SE Mentor Solutions",
       "location": "Kochi, Kerala, India",
       "url": "https://in.linkedin.com/jobs/view/net-developer-sj-iq-at-se-mentor-solutions-4489602477",
-      "description": ".NET Developer (SJ-IQ) .NET Developer (SJ-IQ) SE Mentor Solutions Kochi, Kerala, India Actively Hiring 1 month ago",
+      "description": ".NET Developer (SJ-IQ) .NET Developer (SJ-IQ) SE Mentor Solutions Kochi, Kerala, India 1 month ago",
       "tags": [
         ".net"
       ],
@@ -391,7 +415,7 @@
       "company": "Zeus Learning",
       "location": "Mumbai Metropolitan Region",
       "url": "https://in.linkedin.com/jobs/view/net-developer-at-zeus-learning-4306127282",
-      "description": ".NET Developer .NET Developer Zeus Learning Mumbai Metropolitan Region Actively Hiring 1 year ago",
+      "description": ".NET Developer .NET Developer Zeus Learning Mumbai Metropolitan Region 1 year ago",
       "tags": [
         ".net"
       ],
@@ -420,7 +444,7 @@
       "company": "Payoneer",
       "location": "Gurugram, Haryana, India",
       "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-c%23-net-at-payoneer-4501954504",
-      "description": "Senior Software Engineer (C#/.Net) Senior Software Engineer (C#/.Net) Payoneer Gurugram, Haryana, India Actively Hiring 1 week ago",
+      "description": "Senior Software Engineer (C#/.Net) Senior Software Engineer (C#/.Net) Payoneer Gurugram, Haryana, India 1 week ago",
       "tags": [
         ".net",
         "c#"
@@ -450,7 +474,7 @@
       "company": "Aspire Software",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://in.linkedin.com/jobs/view/senior-net-c%23-developer-at-aspire-software-4295671740",
-      "description": "Senior .NET/C# Developer Senior .NET/C# Developer Aspire Software Bengaluru, Karnataka, India Actively Hiring 2 weeks ago",
+      "description": "Senior .NET/C# Developer Senior .NET/C# Developer Aspire Software Bengaluru, Karnataka, India 2 weeks ago",
       "tags": [
         ".net",
         "c#"
