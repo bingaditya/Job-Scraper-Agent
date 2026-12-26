@@ -1,52 +1,5 @@
 [
   {
-    "score": 74,
-    "reasons": [
-      "Matched skills: C#, .Net",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: C#",
-      "Preferred location: India",
-      "Experience fit around 2+ years"
-    ],
-    "matched_skills": [
-      "C#",
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "3884567313",
-      "title": ".Net Developer \u2013C#",
-      "company": "LatentBridge",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://in.linkedin.com/jobs/view/net-developer-%E2%80%93c%23-at-latentbridge-3884567313",
-      "description": ".Net Developer \u2013C# .Net Developer \u2013C# LatentBridge Pune Division, Maharashtra, India 2 years ago",
-      "tags": [
-        ".net",
-        "c#"
-      ],
-      "published_at": "2024-04-04",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "6781d61ef73107d381e30c9535bf76e979013c3f"
-    },
-    "resume_suggestion": {
-      "mode": "rules",
-      "summary": "Target .Net Developer \u2013C# at LatentBridge by foregrounding C#, .Net and mirroring the role language without adding new claims.",
-      "keywords_to_emphasize": [
-        "C#",
-        ".Net"
-      ],
-      "missing_resume_keywords": [
-        "C#",
-        ".Net"
-      ],
-      "bullet_suggestions": [
-        "Rewrite one impact bullet to connect C# to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes.",
-        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
-      ]
-    }
-  },
-  {
     "score": 64,
     "reasons": [
       "Matched skills: SQL, C#, .Net",
@@ -116,7 +69,7 @@
       "company": "Solvative",
       "location": "Asia",
       "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
-      "description": "AI/ML Engineer Company: Solvative Experience: 2\u00e2\u0080\u00933 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2\u00e2\u0080\u00933 years of experience in developing and implementing production-grade AI/ML solutions. The ideal candidate should have strong fundamentals in Machine Learning, predictive analytics, and classification algorithms, along with practical experience building reliable, scalable AI systems. We are specifically looking for candidates who have implemented real-world AI solutions in production environments, beyond basic LLM API integrations or API wrapper development. Key Responsibilities Design, develop, train, and deploy machine learning models for real-world business problems. Implement predictive analytics and classification algorithms. Build production-ready AI applications using modern AI architectures. Develop Graph-based RAG and Multimodal RAG systems. Implement role-based access control (RBAC) within AI applications. Design and implement context engineering and tool/function-calling approaches. Implement AI guardrails for security, safety, and response reliability. Develop monitoring, tracing, and observability mechanisms for AI applications. Ensure system reliability, scalability, performance, and maintainability. Monitor deployed ML models and continuously improve their performance. Required Technical Skills 1. Machine Learning Strong hands-on experience in Machine Learning. Experience with predictive analytics and classification algorithms. Knowledge of regression, decision trees, random forests, XGBoost, and clustering. 2. Production-Level AI Implementation Experience implementing and deploying production-level AI solutions. Experience building end-to-end AI applications, not just LLM API wrappers. Understanding of production AI architecture and scalability. 3. AI Security and Access Control Experience implementing Role-Based Access Control (RBAC) in AI systems. Understanding of AI security, data access permissions, and user-level authorization. Experience implementing guardrails for AI applications. 4. LLM Engineering and Context Engineering Understanding of context engineering techniques. Experience with tool-based calling / function calling approaches. Ability to design and manage context for AI applications. 5. RAG Architecture Hands-on experience with Graph-based RAG. Experience implementing Multimodal RAG systems. Understanding of retrieval strategies, embeddings, vector databases, and knowledge graphs. 6. Monitoring, Observability and Reliability Experience implementing monitoring and tracing for AI applications. Understanding of AI observability and reliability. Experience with logging, error tracking, performance monitoring, and debugging. Ability to build reliable and scalable AI systems. Good to Have Experience with LangChain, LangGraph or similar AI frameworks. Knowledge of vector databases such as Pinecone, FAISS, Weaviate or ChromaDB. Experience with FastAPI or Flask. Familiarity with Docker and cloud platforms (AWS, Azure or GCP). Knowledge of MLOps and CI/CD pipelines. Candidate Expectations 2\u00e2\u0080\u00933 years of relevant hands-on AI/ML experience. Should be able to explain real-world production AI implementations. Must have practical experience in Machine Learning and predictive modelling. Should have implemented AI guardrails, monitoring, tracing, and access control. Must have exposure to Graph RAG and Multimodal RAG architectures. Important: Candidates whose experience is limited to ChatGPT/Gemini API integration, prompt engineering, or basic LLM API wrappers without actual ML and production AI implementation will not be suitable. Why Solvative? \u00e2\u0080\u00a2 Top-of-the-line Apple laptops for increased mobility and better productivity. \u00e2\u0080\u00a2 Medical insurance for all permanent employees. \u00e2\u0080\u00a2 The opportunity to work with an organization that believes in investing in its employees\u00e2\u0080\u0099growth. \u00e2\u0080\u00a2 An informal work environment that lets you have fun while being productive. \u00e2\u0080\u00a2 Lots of fun activities: we take over a nearby restaurant every last Friday of the month, tickets to all Marvel movies for the entire team, company picnics, and more! Please mention the word **THANK** and tag RMjAuMTY5LjExNC4xNjQ= when applying to show you read the job post completely (#RMjAuMTY5LjExNC4xNjQ=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "AI/ML Engineer Company: Solvative Experience: 2\u00e2\u0080\u00933 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2\u00e2\u0080\u00933 years of experience in developing and implementing production-grade AI/ML solutions. The ideal candidate should have strong fundamentals in Machine Learning, predictive analytics, and classification algorithms, along with practical experience building reliable, scalable AI systems. We are specifically looking for candidates who have implemented real-world AI solutions in production environments, beyond basic LLM API integrations or API wrapper development. Key Responsibilities Design, develop, train, and deploy machine learning models for real-world business problems. Implement predictive analytics and classification algorithms. Build production-ready AI applications using modern AI architectures. Develop Graph-based RAG and Multimodal RAG systems. Implement role-based access control (RBAC) within AI applications. Design and implement context engineering and tool/function-calling approaches. Implement AI guardrails for security, safety, and response reliability. Develop monitoring, tracing, and observability mechanisms for AI applications. Ensure system reliability, scalability, performance, and maintainability. Monitor deployed ML models and continuously improve their performance. Required Technical Skills 1. Machine Learning Strong hands-on experience in Machine Learning. Experience with predictive analytics and classification algorithms. Knowledge of regression, decision trees, random forests, XGBoost, and clustering. 2. Production-Level AI Implementation Experience implementing and deploying production-level AI solutions. Experience building end-to-end AI applications, not just LLM API wrappers. Understanding of production AI architecture and scalability. 3. AI Security and Access Control Experience implementing Role-Based Access Control (RBAC) in AI systems. Understanding of AI security, data access permissions, and user-level authorization. Experience implementing guardrails for AI applications. 4. LLM Engineering and Context Engineering Understanding of context engineering techniques. Experience with tool-based calling / function calling approaches. Ability to design and manage context for AI applications. 5. RAG Architecture Hands-on experience with Graph-based RAG. Experience implementing Multimodal RAG systems. Understanding of retrieval strategies, embeddings, vector databases, and knowledge graphs. 6. Monitoring, Observability and Reliability Experience implementing monitoring and tracing for AI applications. Understanding of AI observability and reliability. Experience with logging, error tracking, performance monitoring, and debugging. Ability to build reliable and scalable AI systems. Good to Have Experience with LangChain, LangGraph or similar AI frameworks. Knowledge of vector databases such as Pinecone, FAISS, Weaviate or ChromaDB. Experience with FastAPI or Flask. Familiarity with Docker and cloud platforms (AWS, Azure or GCP). Knowledge of MLOps and CI/CD pipelines. Candidate Expectations 2\u00e2\u0080\u00933 years of relevant hands-on AI/ML experience. Should be able to explain real-world production AI implementations. Must have practical experience in Machine Learning and predictive modelling. Should have implemented AI guardrails, monitoring, tracing, and access control. Must have exposure to Graph RAG and Multimodal RAG architectures. Important: Candidates whose experience is limited to ChatGPT/Gemini API integration, prompt engineering, or basic LLM API wrappers without actual ML and production AI implementation will not be suitable. Why Solvative? \u00e2\u0080\u00a2 Top-of-the-line Apple laptops for increased mobility and better productivity. \u00e2\u0080\u00a2 Medical insurance for all permanent employees. \u00e2\u0080\u00a2 The opportunity to work with an organization that believes in investing in its employees\u00e2\u0080\u0099growth. \u00e2\u0080\u00a2 An informal work environment that lets you have fun while being productive. \u00e2\u0080\u00a2 Lots of fun activities: we take over a nearby restaurant every last Friday of the month, tickets to all Marvel movies for the entire team, company picnics, and more! Please mention the word **THANK** and tag RMjAuMTI1LjIyOC4yMTE= when applying to show you read the job post completely (#RMjAuMTI1LjIyOC4yMTE=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "tags": [
         "programming"
       ],
@@ -259,6 +212,19 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "36b77a2ded6fbd30fb5147b0899ac94fe1794442"
+    },
+    "resume_suggestion": {
+      "mode": "rules",
+      "summary": "Target .Net Developer at BNP Paribas by foregrounding .Net and mirroring the role language without adding new claims.",
+      "keywords_to_emphasize": [
+        ".Net"
+      ],
+      "missing_resume_keywords": [
+        ".Net"
+      ],
+      "bullet_suggestions": [
+        "Rewrite one impact bullet to connect .Net to a measurable delivery, such as data pipelines, platform automation, or analytics outcomes."
+      ]
     }
   },
   {
@@ -404,35 +370,6 @@
       "remote": false,
       "metadata": {},
       "fingerprint": "665fd4832df0657b3d8dd97ce567c40696de2b08"
-    }
-  },
-  {
-    "score": 54,
-    "reasons": [
-      "Matched skills: .Net",
-      "Preferred title match: .net Developer",
-      "Search keyword hit: .Net",
-      "Preferred location: India",
-      "Experience requirement not strict"
-    ],
-    "matched_skills": [
-      ".Net"
-    ],
-    "job": {
-      "source": "linkedin",
-      "source_id": "4443990277",
-      "title": ".NET Developer",
-      "company": "Techies Institute",
-      "location": "Ahmedabad, Gujarat, India",
-      "url": "https://in.linkedin.com/jobs/view/net-developer-at-techies-institute-4443990277",
-      "description": ".NET Developer .NET Developer Techies Institute Ahmedabad, Gujarat, India 5 months ago",
-      "tags": [
-        ".net"
-      ],
-      "published_at": "2026-07-22",
-      "remote": false,
-      "metadata": {},
-      "fingerprint": "3f7a1976079c98d12c1360637c2657f1581da718"
     }
   },
   {
