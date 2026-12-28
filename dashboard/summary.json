@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T21:56:48.902968+00:00",
+  "generated_at": "2026-12-28T05:08:48.120903+00:00",
   "candidate": "Candidate Name",
-  "raw_jobs": 80,
-  "deduplicated_jobs": 80,
-  "shortlisted_jobs": 16,
+  "raw_jobs": 60,
+  "deduplicated_jobs": 60,
+  "shortlisted_jobs": 14,
   "new_jobs": 0,
   "notifications_sent": 0,
   "notification_error": null,
@@ -11,11 +11,7 @@
   "top_sources": [
     [
       "linkedin",
-      15
-    ],
-    [
-      "remoteok",
-      1
+      14
     ]
   ],
   "source_stats": [
@@ -26,8 +22,8 @@
     },
     {
       "source": "remoteok",
-      "status": "ok",
-      "jobs_fetched": 20
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='remoteok.com', port=443): Read timed out. (read timeout=30)"
     },
     {
       "source": "linkedin",
