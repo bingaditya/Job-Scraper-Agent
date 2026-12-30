@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T05:21:36.622439+00:00",
+  "generated_at": "2026-12-30T13:47:57.857022+00:00",
   "candidate": "Candidate Name",
   "raw_jobs": 80,
   "deduplicated_jobs": 80,
-  "shortlisted_jobs": 14,
+  "shortlisted_jobs": 15,
   "new_jobs": 0,
   "notifications_sent": 0,
   "notification_error": null,
@@ -11,7 +11,7 @@
   "top_sources": [
     [
       "linkedin",
-      13
+      14
     ],
     [
       "remoteok",
@@ -47,7 +47,7 @@
     {
       "source": "indeed",
       "status": "error",
-      "error": "Indeed page shape changed and parser is not implemented for the new markup."
+      "error": "Indeed blocked automated requests with a security check (403)."
     },
     {
       "source": "naukri",
