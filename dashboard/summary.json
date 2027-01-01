@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:45:07.115159+00:00",
+  "generated_at": "2027-01-01T14:39:16.481444+00:00",
   "candidate": "Candidate Name",
   "raw_jobs": 60,
   "deduplicated_jobs": 60,
@@ -28,7 +28,7 @@
     {
       "source": "linkedin",
       "status": "error",
-      "error": "429 Client Error: Request denied for url: https://www.linkedin.com/jobs/search/?keywords=.Net+Developer&location=India&start=0"
+      "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs/search/?keywords=.Net+Developer&location=India&start=0"
     },
     {
       "source": "builtin",
